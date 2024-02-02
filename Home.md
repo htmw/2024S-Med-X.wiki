@@ -12,7 +12,7 @@ Your Project Description goes here.
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Ronaldo Simbana(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Ronaldo Sambana(<a href="mailto:student pace email id">student pace email id</a>)</td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Marla Capistran(<a href="mailto:student pace email id">student pace email id</a>)</td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Anthony Munoz(<a href="mailto:student pace email id">student pace email id</a>)</td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Rahul Nayanegali(<a href="mailto:student pace email id">student pace email id</a>)</td>
@@ -21,7 +21,7 @@ Your Project Description goes here.
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Leanna Machado(<a href="mailto:student pace email id">student pace email id</a>)</td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Christopher Ospina(<a href="mailto:student pace email id">student pace email id</a>)</td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Filippo Zallocco(<a href="mailto:student pace email id">student pace email id</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Preet(last name here please. Not on the google doc)(<a href="mailto:student pace email id">student pace email id</a>)</td> 
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Prithvi Raimangya(<a href="mailto:student pace email id">student pace email id</a>)</td> 
   </tr>
 </table>
 
