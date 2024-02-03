@@ -12,7 +12,7 @@ Your Project Description goes here.
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Ronaldo Simbana(<a href="mailto:rs77853p@pace.edu ">rs77853p@pace.edu </a>)</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Ronaldo Simbana(<a href="mailto:rs77853p@pace.edu">rs77853p@pace.edu </a>)</td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Marla Capistran(<a href="mailto:student pace email id">student pace email id</a>)</td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Anthony Munoz(<a href="mailto:student pace email id">student pace email id</a>)</td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Rahul Nayanegali(<a href="mailto:student pace email id">student pace email id</a>)</td>
@@ -43,7 +43,7 @@ For icons please refer - https://devicon.dev
 ***
 
 
-## CS691 - Fall 2022 Deliverables
+## CS691 - Spring 2024 Deliverables
 
 
 ### Presentations (Sprint Reviews)
