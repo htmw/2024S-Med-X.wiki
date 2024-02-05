@@ -35,7 +35,7 @@ An overview of how you are going to implement this project goes here
 
 ***
 
-### Languages and Tools
+## Languages and Tools
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="120" height="120"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" title="JS" alt="JS" width="120" height="120"/>&nbsp;
@@ -49,7 +49,7 @@ For icons please refer - https://devicon.dev
 ## CS691 - Spring 2024 Deliverables
 
 
-### Presentations (Sprint Reviews)
+## Presentations (Sprint Reviews)
 1. [Watch Deliverable 1 Presentation Video]() 
 <br />1a. [View Deliverable 1 Presentation Slides as PDF]()
 <br />1b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
@@ -61,19 +61,19 @@ For icons please refer - https://devicon.dev
 
 
 
-### Sprint Burndown Charts and Completed Tasks
+## Sprint Burndown Charts and Completed Tasks
 
 1. [Sprint 1 Completed Tasks]()
 2. [Sprint 2 Burndown Chart and Completed Tasks]()
 
-### Team Working Agreement
+## Team Working Agreement
 
 [Team Working Agreement as PDF]() | <a id="raw-url" href="">Download Team Working Agreement as Word Document</a>
 
 
 ***
 
-### Architecture Diagram
+## Architecture Diagram
 
 [Conceptual Architecture Diagram]()| [Sequence Diagram]()
 
@@ -90,12 +90,12 @@ For icons please refer - https://devicon.dev
 [Persona 3]()
 
 
-### User Stories
+## User Stories
 
 [View User Stories Spreadsheet as PDF]() | <a id="raw-url" href="">Download User Stories as Excel Workbook</a>
 
-### Acceptance Criteria
+## Acceptance Criteria
 [View Acceptance Criteria as PDF]() | <a id="raw-url" href="">Download Acceptance Criteria as Excel Workbook</a>
 
-### Application Test Cases
+## Application Test Cases
 [View Test Cases PDF]() | <a id="raw-url" href="">Download Test Cases as Excel Workbook</a>
