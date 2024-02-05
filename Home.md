@@ -33,7 +33,6 @@ Your Project Description goes here.
 
 An overview of how you are going to implement this project goes here
 
-***
 
 <h2>Languages and Tools</h2>
 
