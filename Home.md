@@ -14,7 +14,7 @@ Your Project Description goes here.
   <tr>
     <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/ronaldo/ProfileImg/img.jpg" width="200">
 <br />Ronaldo Simbana<br>(<a href="mailto:rs77853p@pace.edu">rs77853p@pace.edu </a>)</td> 
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="200"><br />Marla Capistran(<a href="mailto:mc08144p@pace.edu">mc08144p@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="200"><br />Marla Capistran<br>(<a href="mailto:mc08144p@pace.edu">mc08144p@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/anthony/Profile-Images/Anthony-Munoz-Photo.jpg" width="200"><br />Anthony Munoz<br>(<a href="mailto:am15943n@pace.edu">am15943n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="200"><br />Rahul Nayanegali(<a href="mailto:student pace email id">student pace email id</a>)</td>
   </tr>
