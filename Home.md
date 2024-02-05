@@ -14,15 +14,15 @@ Your Project Description goes here.
   <tr>
     <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/ronaldo/ProfileImg/img.jpg" width="200">
 <br />Ronaldo Simbana<br>(<a href="mailto:rs77853p@pace.edu">rs77853p@pace.edu </a>)</td> 
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Marla Capistran(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="200"><br />Marla Capistran(<a href="mailto:mc08144p@pace.edu">mc08144p@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/anthony/Profile-Images/Anthony-Munoz-Photo.jpg" width="200"><br />Anthony Munoz<br>(<a href="mailto:am15943n@pace.edu">am15943n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Rahul Nayanegali(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="200"><br />Rahul Nayanegali(<a href="mailto:student pace email id">student pace email id</a>)</td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Leanna Machado<br />(<a href="mailto:lm77202p@pace.edu">lm77202p@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Christopher Ospina(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="200"><br />Leanna Machado<br />(<a href="mailto:lm77202p@pace.edu">lm77202p@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="200"><br />Christopher Ospina(<a href="mailto:student pace email id">student pace email id</a>)</td>
     <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/filipposimages/images/Filippo1.jpeg" width="200"><br />Filippo Zallocco<br>(<a href="mailto:fz46756n@pace.edu">fz46756n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Prithvi Raimangya(<a href="mailto:student pace email id">student pace email id</a>)</td> 
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="200"><br />Prithvi Raimangya<br>(<a href="pr21243n@pace.edu ">pr21243n@pace.edu</a>)</td> 
   </tr>
 </table>
 
