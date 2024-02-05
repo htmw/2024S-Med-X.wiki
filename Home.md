@@ -38,6 +38,8 @@ An overview of how you are going to implement this project goes here
 ### Languages and Tools
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="120" height="120"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="JS" alt="JS" width="120" height="120"/>&nbsp;
+          
 
 For icons please refer - https://devicon.dev 
  
