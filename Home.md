@@ -19,7 +19,7 @@ Your Project Description goes here.
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Rahul Nayanegali(<a href="mailto:student pace email id">student pace email id</a>)</td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Leanna Machado(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Leanna Machado(<a href="mailto:lm77202p@pace.edu">lm77202p@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Christopher Ospina(<a href="mailto:student pace email id">student pace email id</a>)</td>
     <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/filipposimages/images/Filippo1.jpeg" width="200"><br />Filippo Zallocco<br>(<a href="mailto:fz46756n@pace.edu">fz46756n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Prithvi Raimangya(<a href="mailto:student pace email id">student pace email id</a>)</td> 
