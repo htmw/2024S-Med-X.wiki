@@ -50,6 +50,9 @@ An overview of how you are going to implement this project goes here
       <br />JavaScript
     </td>
     <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" title="NodeJS" alt=NodeJS" width="120" height="120"/>
+      <br />NodeJS
+    <td align="center" valign="center">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" title="Python" alt="Python" width="120" height="120"/>
       <br />Python
     </td>
