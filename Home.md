@@ -42,10 +42,6 @@ An overview of how you are going to implement this project goes here
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="120" height="120"/>
-      <br />AWS
-    </td>
-    <td align="center" valign="center">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" title="JS" alt="JS" width="120" height="120"/>
       <br />JavaScript
     </td>
@@ -89,6 +85,10 @@ An overview of how you are going to implement this project goes here
     <td align="center" valign="center">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" title="VSCode" alt="VSCode" width="120" height="120"/>
       <br />VSCode
+    </td>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" title="Github" alt="Github" width="120" height="120"/>
+      <br />Github
     </td>
   </tr>
 </table>
