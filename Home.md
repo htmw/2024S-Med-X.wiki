@@ -83,6 +83,10 @@ An overview of how you are going to implement this project goes here
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" title="Figma" alt="Figma" width="120" height="120"/>
       <br />Figma
     </td>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" title="VSCode" alt="VSCode" width="120" height="120"/>
+      <br />VSCode
+    </td>
   </tr>
 </table>
 
