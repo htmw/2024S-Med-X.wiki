@@ -102,9 +102,9 @@ For icons please refer - https://devicon.dev
 
 
 ## Presentations (Sprint Reviews)
-1. <a href="https://www.w3schools.com" target="_blank">Visit W3Schools</a>
-<br />1a. <a href="https://www.w3schools.com" target="_blank">Visit W3Schools</a>
-<br />1b. <a href="https://www.w3schools.com" target="_blank">Visit W3Schools</a>
+1. <a href="https://www.w3schools.com" target="_blank" rel="noopener noreferrer">Visit W3Schools</a>
+<br />1a. <a href="https://www.w3schools.com" target="_blank" rel="noopener noreferrer">Visit W3Schools</a>
+<br />1b. <a href="https://www.w3schools.com" target="_blank" rel="noopener noreferrer">Visit W3Schools</a>
 
 2. [Watch Deliverable 2 Presentation Video]() 
 <br />2a. [View Deliverable 2 Presentation Slides as PDF]()
