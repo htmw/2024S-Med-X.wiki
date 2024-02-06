@@ -37,7 +37,9 @@ An overview of how you are going to implement this project goes here
 
 # Languages and Tools
 
-<table>
+## Programming Languages and Frameworks
+
+<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="120" height="120"/>
