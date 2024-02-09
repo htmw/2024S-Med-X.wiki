@@ -61,18 +61,18 @@ An overview of how you are going to implement this project goes here
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" title="NodeJS" alt=NodeJS" width="120" height="120"/>
       <br />NodeJS
     </td>
-
     </tr>
+
     <tr>
-    <td align="center" valign="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" title="Tailwind CSS" alt=Tailwind CSS" width="120" height="120"/>
-      <br />Tailwind CSS
-    </td>
-    <td align="center" valign="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" title="Python" alt="Python" width="120" height="120"/>
-      <br />Python
-    </td>
-  </tr>
+      <td align="center" valign="center">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" title="Tailwind CSS" alt=Tailwind CSS" width="120" height="120"/>
+        <br />Tailwind CSS
+      </td>
+      <td align="center" valign="center">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" title="Python" alt="Python" width="120" height="120"/>
+        <br />Python
+      </td>
+    </tr>
 </table>
 
 ## Databases
