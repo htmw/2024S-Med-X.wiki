@@ -114,8 +114,6 @@ An overview of how you are going to implement this project goes here
     </td>
   </tr>
 </table>
-
-For icons please refer - https://devicon.dev 
  
 ***
 
