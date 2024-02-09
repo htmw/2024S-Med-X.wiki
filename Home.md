@@ -131,7 +131,6 @@ For icons please refer - https://devicon.dev
 ## Sprint Burndown Charts and Completed Tasks
 
 1. [Sprint 1 Completed Tasks]()
-2. [Sprint 2 Burndown Chart and Completed Tasks]()
 
 ## Team Working Agreement
 
@@ -139,13 +138,6 @@ For icons please refer - https://devicon.dev
 
 
 ***
-
-## Architecture Diagram
-
-[Conceptual Architecture Diagram]()| [Sequence Diagram]()
-
-***
-
 
 ## Additional Project Artifacts
 
@@ -156,13 +148,3 @@ For icons please refer - https://devicon.dev
 [Doctor]()
 <br/> 
 [Radiologist]()
-
-## User Stories
-
-[View User Stories Spreadsheet as PDF]() | <a id="raw-url" href="">Download User Stories as Excel Workbook</a>
-
-## Acceptance Criteria
-[View Acceptance Criteria as PDF]() | <a id="raw-url" href="">Download Acceptance Criteria as Excel Workbook</a>
-
-## Application Test Cases
-[View Test Cases PDF]() | <a id="raw-url" href="">Download Test Cases as Excel Workbook</a>
