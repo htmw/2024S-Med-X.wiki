@@ -97,13 +97,11 @@ For icons please refer - https://devicon.dev
  
 ***
 
-
 ## CS691 - Spring 2024 Deliverables
-
 
 ## Presentations (Sprint Reviews)
 
-###Deliverable 1
+### Deliverable 1
 
 1. [Watch Deliverable 1 Presentation Video]() 
 <br />1a. [View Deliverable 2 Presentation Slides as PDF](https://www.youtube.com)
