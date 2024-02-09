@@ -103,17 +103,12 @@ For icons please refer - https://devicon.dev
 
 ## Presentations (Sprint Reviews)
 
+###Deliverable 1
+
 1. [Watch Deliverable 1 Presentation Video]() 
 <br />1a. [View Deliverable 2 Presentation Slides as PDF](https://www.youtube.com)
 <br />1b. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br />2c. [Watch Demo 1]()
-
-2. [Watch Deliverable 2 Presentation Video]() 
-<br />2a. [View Deliverable 2 Presentation Slides as PDF]()
-<br />2b. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PowerPoint</a>
-<br />2c. [Watch Demo 1]()
-
-
 
 ## Sprint Burndown Charts and Completed Tasks
 
