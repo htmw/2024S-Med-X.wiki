@@ -104,7 +104,7 @@ For icons please refer - https://devicon.dev
 ## Presentations (Sprint Reviews)
 
 1. [Watch Deliverable 1 Presentation Video]() 
-<br />1a. [View Deliverable 2 Presentation Slides as PDF](https://www.youtube.com){:target="_blank"}
+<br />1a. [View Deliverable 2 Presentation Slides as PDF](https://www.youtube.com)
 <br />1b. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br />2c. [Watch Demo 1]()
 
