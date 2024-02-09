@@ -1,4 +1,5 @@
-# Med-X AI Wiki
+# Med-X AI Wiki 
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" title="HTML5" alt="HTML5" width="120" height="120"/>
 
 ***
 
