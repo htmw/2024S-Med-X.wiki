@@ -130,12 +130,12 @@ For icons please refer - https://devicon.dev
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1]()
-<br/>
-[Persona 2]()
-<br/> 
-[Persona 3]()
 
+[Patient](https://github.com/htmw/2024S-Med-X/blob/anthony/Personas/Patient%20Persona.pdf)
+<br/>
+[Doctor]()
+<br/> 
+[Radiologist]()
 
 ## User Stories
 
