@@ -4,7 +4,9 @@
 
 ## Project Description
 
-Your Project Description goes here.
+The Common Thorax Disease Detector, a web app, is a highly trained deep-learning model that classifies X-ray images, reducing the need for a radiologist to examine them. This app is for medical professionals to upload X-ray chest images, have doctors examine them, and send the results to the patient. 
+
+The application uses neural network models that will detect common chest health issues, allowing radiologists to spend less time reading X-rays. This will reduce the time it takes for a patient to receive their diagnosis through the use of AI.
 
 ***
 
