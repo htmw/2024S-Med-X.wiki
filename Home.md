@@ -73,10 +73,6 @@ An overview of how you are going to implement this project goes here
       <br />Python
     </td>
     <td align="center" valign="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" title="Docker" alt="Docker" width="120" height="120"/>
-      <br />Docker
-    </td>
-    <td align="center" valign="center">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" title="TensorFlow" alt="TensorFlow" width="120" height="120"/>
       <br />TensorFlow
     </td>
@@ -110,6 +106,10 @@ An overview of how you are going to implement this project goes here
       <img src="https://raw.githubusercontent.com/BrewingTechnologies/QuickLearning/main/Languages%20and%20Tools/github.jpg" title="Github" alt="Github" width="120" height="120"/>
       <br />Github
     </td>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" title="Docker" alt="Docker" width="120" height="120"/>
+      <br />Docker
+    </td>
   </tr>
 </table>
 
@@ -126,7 +126,6 @@ For icons please refer - https://devicon.dev
 1. [Watch Deliverable 1 Presentation Video]() 
 <br />1a. [View Deliverable 2 Presentation Slides as PDF](https://www.youtube.com)
 <br />1b. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PowerPoint</a>
-<br />2c. [Watch Demo 1]()
 
 ## Sprint Burndown Charts and Completed Tasks
 
