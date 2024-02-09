@@ -63,16 +63,24 @@ An overview of how you are going to implement this project goes here
     </td>
     </tr>
 
-    <tr>
-      <td align="center" valign="center">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" title="Tailwind CSS" alt=Tailwind CSS" width="120" height="120"/>
-        <br />Tailwind CSS
-      </td>
-      <td align="center" valign="center">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" title="Python" alt="Python" width="120" height="120"/>
-        <br />Python
-      </td>
-    </tr>
+  <tr>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" title="Tailwind CSS" alt=Tailwind CSS" width="120" height="120"/>
+      <br />Tailwind CSS
+    </td>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" title="Python" alt="Python" width="120" height="120"/>
+      <br />Python
+    </td>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" title="Docker" alt="Docker" width="120" height="120"/>
+      <br />Docker
+    </td>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" title="TensorFlow" alt="TensorFlow" width="120" height="120"/>
+      <br />TensorFlow
+    </td>
+  </tr>
 </table>
 
 ## Databases
