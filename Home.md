@@ -87,7 +87,7 @@ An overview of how you are going to implement this project goes here
       <br />VSCode
     </td>
     <td align="center" valign="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" title="Github" alt="Github" width="120" height="120"/>
+      <i class="devicon-github-original"></i>
       <br />Github
     </td>
   </tr>
