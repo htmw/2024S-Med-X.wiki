@@ -42,6 +42,14 @@ An overview of how you are going to implement this project goes here
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" title="HTML5" alt="HTML5" width="120" height="120"/>
+      <br />HTML5
+    </td>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" title="CSS" alt="CSS" width="120" height="120"/>
+      <br />CSS
+    </td>
+    <td align="center" valign="center">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" title="JS" alt="JS" width="120" height="120"/>
       <br />JavaScript
     </td>
@@ -52,17 +60,12 @@ An overview of how you are going to implement this project goes here
     <td align="center" valign="center">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" title="NodeJS" alt=NodeJS" width="120" height="120"/>
       <br />NodeJS
+    </tr>
+
+    <tr>
     <td align="center" valign="center">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" title="Python" alt="Python" width="120" height="120"/>
       <br />Python
-    </td>
-    <td align="center" valign="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" title="HTML5" alt="HTML5" width="120" height="120"/>
-      <br />HTML5
-    </td>
-    <td align="center" valign="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" title="CSS" alt="CSS" width="120" height="120"/>
-      <br />CSS
     </td>
   </tr>
 </table>
