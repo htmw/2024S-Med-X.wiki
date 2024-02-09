@@ -124,8 +124,8 @@ An overview of how you are going to implement this project goes here
 ### Deliverable 1
 
 1. [Watch Deliverable 1 Presentation Video]() 
-<br />1a. [View Deliverable 2 Presentation Slides as PDF](https://www.youtube.com)
-<br />1b. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://www.youtube.com)
+<br />1b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
 ## Sprint Burndown Charts and Completed Tasks
 
