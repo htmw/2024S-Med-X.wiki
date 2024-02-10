@@ -1,7 +1,7 @@
 # Med-X AI Wiki 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" title="HTML5" alt="HTML5" width="120" height="120"/>
 
-<img src="https://paceuniversity-my.sharepoint.com/:i:/r/personal/mc08144p_pace_edu/Documents/Med-X%20Team/[Logo.png](https://paceuniversity-my.sharepoint.com/:i:/r/personal/mc08144p_pace_edu/Documents/Med-X%20Team/Logo.png?csf=1&web=1&e=cg9hK0)?csf=1&web=1&e=cg9hK0" width="120" height="120">
+<img src="https://github.com/htmw/2024S-Med-X/blob/Prithvi/profileimg/Logo.png" width="120" height="120">
 
 ***
 
