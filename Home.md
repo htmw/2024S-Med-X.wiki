@@ -128,7 +128,8 @@ An overview of how you are going to implement this project goes here
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://www.youtube.com)
 <br />1b. <a id="raw-url" href="" >Download Deliverable 1 Presentation Slides as PowerPoint</a>
 <br />1c. [Download Deliverable 1 Presentation Slides as PowerPoint in new tab](https://www.youtube.com)
-
+ <script src='https://cdn.jsdelivr.net/gh/eddymens/markdown-external-link-script@v2.0.0/main.min.js'></script>
+ 
 ## Sprint Burndown Charts and Completed Tasks
 
 1. [Sprint 1 Completed Tasks]()
