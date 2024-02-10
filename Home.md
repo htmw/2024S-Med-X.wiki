@@ -1,6 +1,6 @@
 # Med-X AI Wiki 
 <img src="https://www.figma.com/file/iyFcFIy8JCS4qPtTpRoClR/Preet?type=design&node-id=80-50&mode=design&t=A2URXiTTWUdpq8f4-4" title="HTML5" alt="HTML5" width="120" height="120"/>***
-/*https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg*/
+https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg
 ## Project Description
 
 The Common Thorax Disease Detector, a web app, is a highly trained deep-learning model that classifies X-ray images, reducing the need for a radiologist to examine them. This app is for medical professionals who upload X-ray chest images, have doctors examine them, and send the results to the patient. 
