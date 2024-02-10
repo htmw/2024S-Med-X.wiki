@@ -1,5 +1,5 @@
 # Med-X AI Wiki 
-<img "src="https://github.com/htmw/2024S-Med-X/blob/Prithvi/Logo.png" width="300" height="300">
+<img src="https://github.com/htmw/2024S-Med-X/blob/Prithvi/Logo.png" width="300" height="300">
 
 ***
 
