@@ -1,6 +1,6 @@
 # Med-X AI Wiki 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" title="HTML5" alt="HTML5" width="120" height="120"/>
-
+<img src="https://paceuniversity-my.sharepoint.com/personal/mc08144p_pace_edu/_layouts/15/onedrive.aspx?FolderCTID=0x012000037A78E1CBFF7841929A8D0C313DFD8A&id=%2Fpersonal%2Fmc08144p%5Fpace%5Fedu%2FDocuments%2FMed%2DX%20Team%2FLogo%2Epng&parent=%2Fpersonal%2Fmc08144p%5Fpace%5Fedu%2FDocuments%2FMed%2DX%20Team" width="120" height="120">
 ***
 
 ## Project Description
