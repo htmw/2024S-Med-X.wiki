@@ -1,8 +1,5 @@
 # Med-X AI Wiki 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" title="HTML5" alt="HTML5" width="120" height="120"/>
-
 <img src="https://github.com/htmw/2024S-Med-X/blob/Prithvi/Logo.png" width="120" height="120">
-
 ***
 
 ## Project Description
