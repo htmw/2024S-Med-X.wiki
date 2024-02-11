@@ -137,7 +137,7 @@ An overview of how you are going to implement this project goes here
  
 ## Sprint Burndown Charts and Completed Tasks
 
-1. [Sprint 1 Completed Tasks]()
+1. [Sprint 1 Burndown and Completed Tasks]()
 
 ## Team Working Agreement
 
