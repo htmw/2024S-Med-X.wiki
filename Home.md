@@ -101,6 +101,10 @@ An overview of how you are going to implement this project goes here
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-plain.svg" title="Firebase" alt="Firebase" width="120" height="120"/>
       <br />Firebase
     </td>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="120" height="120"/>
+      <br />AWS
+    </td>
   </tr>
 </table>
 
