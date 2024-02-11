@@ -79,6 +79,10 @@ An overview of how you are going to implement this project goes here
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" title="TensorFlow" alt="TensorFlow" width="120" height="120"/>
       <br />TensorFlow
     </td>
+    <td align="center" valign="center">
+      <img src="https://nestjs.com/logo-small.ede75a6b.svg" title="NestJS" alt="NestJS" width="120" height="120"/>
+      <br />NestJS
+    </td>
   </tr>
 </table>
 
