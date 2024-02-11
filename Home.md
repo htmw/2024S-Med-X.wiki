@@ -82,6 +82,8 @@ An overview of how you are going to implement this project goes here
   </tr>
 </table>
 
+## Algorithms
+
 ## Databases
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
