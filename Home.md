@@ -38,9 +38,9 @@ An overview of how you are going to implement this project goes here
 
 ***
 
-# Languages and Tools
+## Languages and Tools
 
-## Programming Languages and Frameworks
+### Programming Languages and Frameworks
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
@@ -82,7 +82,7 @@ An overview of how you are going to implement this project goes here
   </tr>
 </table>
 
-## Algorithms
+### Algorithms
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
@@ -93,7 +93,7 @@ An overview of how you are going to implement this project goes here
   </tr>
 </table>
 
-## Databases
+### Databases
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
@@ -112,7 +112,7 @@ An overview of how you are going to implement this project goes here
   </tr>
 </table>
 
-## Tools
+### Tools
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
