@@ -126,24 +126,24 @@ An overview of how you are going to implement this project goes here
 
 ## CS691 - Spring 2024 Deliverables
 
-## Presentations (Sprint Reviews)
+### Presentations (Sprint Reviews)
 
-### Deliverable 1
+#### Deliverable 1
 
 1. [Watch Deliverable 1 Presentation Video]() | [Click here to download mp4 File]() 
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://www.youtube.com)
 <br />1b. <a id="raw-url" href="" >Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
  
-## Sprint Burndown Charts and Completed Tasks
+### Sprint Burndown Charts and Completed Tasks
 
 1. [Sprint 1 Burndown and Completed Tasks]()
 
-## Retrospectives
+### Retrospectives
 
 1. [Sprint 1 Retrospective 1]() 
 
-## Team Working Agreement
+### Team Working Agreement
 
 [Team Working Agreement as PDF]() | <a id="raw-url" href="">Download Team Working Agreement as Word Document</a>
 
