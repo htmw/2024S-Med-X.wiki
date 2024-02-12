@@ -3,15 +3,15 @@
 
 ***
 
-## Project Description
+# Project Description
 
-The Common Thorax Disease Detector, is a web app that has a highly trained deep-learning model that classifies x-ray images, reducing the need for a radiologist to examine them. It is for medical professionals and patients who upload x-ray chest images the Med-X AI app is an application that uses deep-neural network models that will detect common chest health issues rather than having to wait for a radiologist to examine x-ray images that are not a priority for them our application will reduce the time it takes for a patient to receive their diagnosis by using AI.
+The Common Thorax Disease Detector, is a web app that has a highly trained deep-learning model that classifies x-ray images, reducing the need for a radiologist to examine them. It is for medical professionals and patients who upload x-ray chest images the Med-X AI app is an application that uses deep neural network models that will detect common chest health issues rather than having to wait for a radiologist to examine x-ray images that are not a priority for them our application will reduce the time it takes for a patient to receive their diagnosis by using AI.
 
-The application uses neural network models that will detect common chest health issues, allowing radiologists to spend less time reading x-rays. This will reduce the time it takes for a patient to receive their diagnosis through the use of AI.
+The application uses neural network models that will detect common chest health issues, allowing radiologists to spend less time reading X-rays. This will reduce the time it takes for a patient to receive their diagnosis through the use of AI.
 
 ***
 
-## Team Members
+# Team Members
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
@@ -31,16 +31,16 @@ The application uses neural network models that will detect common chest health 
 
 ***
 
-## Project Design
+# Project Design
 
 
 An overview of how you are going to implement this project goes here
 
 ***
 
-## Languages and Tools
+# Languages and Tools
 
-### Programming Languages and Frameworks
+## Programming Languages and Frameworks
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
@@ -82,7 +82,7 @@ An overview of how you are going to implement this project goes here
   </tr>
 </table>
 
-### Algorithms
+## Algorithms
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
@@ -93,7 +93,7 @@ An overview of how you are going to implement this project goes here
   </tr>
 </table>
 
-### Databases
+## Databases
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
@@ -112,7 +112,7 @@ An overview of how you are going to implement this project goes here
   </tr>
 </table>
 
-### Tools
+## Tools
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
@@ -137,34 +137,34 @@ An overview of how you are going to implement this project goes here
  
 ***
 
-## CS691 - Spring 2024 Deliverables
+# CS691 - Spring 2024 Deliverables
 
-### Presentations (Sprint Reviews)
+## Presentations (Sprint Reviews)
 
-#### Deliverable 1
+### Sprint 1
 
 1. [Watch Deliverable 1 Presentation Video]() | [Click here to download mp4 File]() 
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://www.youtube.com)
 <br />1b. <a id="raw-url" href="" >Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
  
-### Sprint Burndown Charts and Completed Tasks
+## Sprint Burndown Charts and Completed Tasks
 
 1. [Sprint 1 Burndown and Completed Tasks]()
 
-### Retrospectives
+## Retrospectives
 
 1. [Sprint 1 Retrospective 1]() 
 
-### Team Working Agreement
+## Team Working Agreement
 
 [Team Working Agreement as PDF]() | <a id="raw-url" href="">Download Team Working Agreement as Word Document</a>
 
 ***
 
-## Additional Project Artifacts
+# Additional Project Artifacts
 
-### Product Personas
+## Product Personas
 
 [Patient](https://github.com/htmw/2024S-Med-X/blob/anthony/Personas/Patient%20Persona.pdf)
 <br/>
