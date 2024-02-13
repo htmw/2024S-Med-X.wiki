@@ -161,8 +161,8 @@ An overview of how you are going to implement this project goes here
 
 ## Product Personas
 
-[Patient](https://github.com/htmw/2024S-Med-X/blob/anthony/Personas/Patient%20Persona.pdf)
+[Patient](https://github.com/htmw/2024S-Med-X/blob/main/Personas/Patient%20Persona.pdf)
 <br/>
-[Doctor]()
+[Doctor](https://github.com/htmw/2024S-Med-X/blob/main/Personas/Doctor%20Persona.pdf)
 <br/> 
-[Radiologist]()
+[Radiologist](https://github.com/htmw/2024S-Med-X/blob/main/Personas/Radiologist%20Persona.pdf)
