@@ -25,7 +25,7 @@ The application uses neural network models that will detect common chest health 
     <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/marla/Profile-Images/LeannaProfileImage.jpg" width="200"><br />Leanna Machado<br />(<a href="mailto:lm77202p@pace.edu">lm77202p@pace.edu</a>)<br />Developer<br></td>
     <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/marla/Profile-Images/ChrisProfileImage1.jpg" width="200"><br />Christopher Ospina<br>(<a href="co05453n@pace.edu">co05453n@pace.edu</a>)<br />Developer<br></td>
     <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/filipposimages/images/Filippo1.jpeg" width="200"><br />Filippo Zallocco<br>(<a href="mailto:fz46756n@pace.edu">fz46756n@pace.edu</a>)<br />Developer<br></td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/marla/Profile-Images/PreetProfileImage1.jpg" width="200"><br />Prithvi Raimangya<br>(<a href="pr21243n@pace.edu ">pr21243n@pace.edu</a>)<br />Designer / Devloper<br></td> 
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/marla/Profile-Images/PreetProfileImage1.jpg" width="200"><br />Prithvi Raimangya<br>(<a href="pr21243n@pace.edu ">pr21243n@pace.edu</a>)<br />Designer | Devloper<br></td> 
   </tr>
 </table>
 
