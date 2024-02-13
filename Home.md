@@ -32,8 +32,8 @@ The application uses neural network models that will detect common chest health 
 ***
 
 # Project Design
-<img src="https://github.com/htmw/2024S-Med-X/blob/ronaldo/Project%20Design%20Pictures/Brainstorming%20App%20Design.jpeg" width="200" height="200">
-<img src="https://github.com/htmw/2024S-Med-X/blob/ronaldo/Project%20Design%20Pictures/Final%20Design%20App.jpeg" width="200" height="200">
+<img src="https://github.com/htmw/2024S-Med-X/blob/ronaldo/Project%20Design%20Pictures/Brainstorming%20App%20Design.jpeg" width="400" height="200">
+<img src="https://github.com/htmw/2024S-Med-X/blob/ronaldo/Project%20Design%20Pictures/Final%20Design%20App.jpeg" width="400" height="200">
 
 
 An overview of how you are going to implement this project goes here
