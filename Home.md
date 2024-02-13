@@ -153,7 +153,7 @@ An overview of how you are going to implement this project goes here
 
 ## Team Working Agreement
 
-[Team Working Agreement as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Team%20Agreement%20-%20CS%20691.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Med-X/blob/main/Documents/Team%20Agreement%20-%20CS%20691.docx">Download Team Working Agreement as Word Document</a>
+[Team Working Agreement as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Team%20Agreement%20-%20CS%20691.pdf) | [Team Working Agreement as Word Document](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Team%20Agreement%20-%20CS%20691.pdf)
 
 ***
 
