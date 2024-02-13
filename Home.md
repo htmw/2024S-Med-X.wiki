@@ -147,14 +147,9 @@ An overview of how you are going to implement this project goes here
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://www.youtube.com)
 <br />1b. <a id="raw-url" href="" >Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
- 
-## Sprint Burndown Charts and Completed Tasks
-
-1. [Sprint 1 Burndown and Completed Tasks]()
-
 ## Retrospectives
 
-1. [Watch Sprint 1 Retrospective](https://www.youtube.com/watch?v=9q8blG1430M) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/anthony/Retrospectives/Med-X-Retrospective%201%20Video.mp4) 
+1. [Watch Sprint 1 Retrospective](https://www.youtube.com/watch?v=9q8blG1430M){:target="_blank"} | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/anthony/Retrospectives/Med-X-Retrospective%201%20Video.mp4) 
 
 ## Team Working Agreement
 
