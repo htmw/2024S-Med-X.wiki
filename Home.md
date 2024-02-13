@@ -150,8 +150,8 @@ An overview of how you are going to implement this project goes here
 ### Sprint 1
 
 1. [Watch Deliverable 1 Presentation Video]() | [Click here to download mp4 File]() 
-<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://www.youtube.com)
-<br />1b. [Download Deliverable 1 Presentation Slides as PowerPoint]()</a>
+<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%201%20Presentation.pdf)
+<br />1b. [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Med-X/blob/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%201%20Presentation.pptx)
 
 ## Retrospectives
 
