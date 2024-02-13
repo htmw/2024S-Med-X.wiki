@@ -154,7 +154,7 @@ An overview of how you are going to implement this project goes here
 
 ## Retrospectives
 
-1. [Watch Sprint 1 Retrospective]() | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/anthony/Retrospectives/Med-X-Retrospective%201%20Video.mp4) 
+1. [Watch Sprint 1 Retrospective](https://www.youtube.com/watch?v=9q8blG1430M) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/anthony/Retrospectives/Med-X-Retrospective%201%20Video.mp4) 
 
 ## Team Working Agreement
 
