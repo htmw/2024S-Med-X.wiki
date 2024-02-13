@@ -33,7 +33,7 @@ The application uses neural network models that will detect common chest health 
 
 # Project Design
 
-# Brainstorming Designs
+# Brainstorming Design
 <img src="https://github.com/htmw/2024S-Med-X/blob/ronaldo/Project%20Design%20Pictures/Brainstorming%20App%20Design.jpeg" width="300" height="200">
 
 # Final Design
