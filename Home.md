@@ -42,7 +42,7 @@ The application uses neural network models that will detect common chest health 
 <img src="https://github.com/htmw/2024S-Med-X/blob/ronaldo/Project%20Design%20Pictures/Final%20Design%20App.jpeg" width="300" height="200">
 
 
-An overview of how you are going to implement this project goes here
+Following several brainstorming sessions, the product designer of our team recommended leveraging Figma to implement our application concept. Next, he presented his version of the app, including a high-level overview of its functionalities. Finally, we integrated the common features from all members' drafts into the designer’s sketch, delivering a final, practical design.
 
 ***
 
