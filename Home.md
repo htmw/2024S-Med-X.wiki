@@ -140,6 +140,11 @@ An overview of how you are going to implement this project goes here
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" title="Docker" alt="Docker" width="120" height="120"/>
       <br />Docker
     </td>
+    </td>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" title="Postman" alt="Postman" width="120" height="120"/>
+      <br />Postman
+    </td>
   </tr>
 </table>
  
