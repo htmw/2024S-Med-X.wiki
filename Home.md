@@ -9,6 +9,8 @@ The Common Thorax Disease Detector, is a web app that has a highly trained deep-
 
 The application uses neural network models that will detect common chest health issues, allowing radiologists to spend less time reading X-rays. This will reduce the time it takes for a patient to receive their diagnosis through the use of AI.
 
+[Project Description as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Project_Description/Med-X%20Project%20Description.pdf) | [Project Description as Word Document](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Project_Description/Med-X%20Project%20Description.docx)
+
 ***
 
 # Team Members
