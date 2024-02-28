@@ -18,7 +18,7 @@ The application uses neural network models that will detect common chest health 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/main/Profile-Images/Ronaldo.jpg" width="200">
-<br />Ronaldo Simbana<br>(<a href="mailto:rs77853p@pace.edu">rs77853p@pace.edu </a>)<br />Scrum Master / Developer<br></td> 
+<br />Ronaldo Simbana<br>(<a href="mailto:rs77853p@pace.edu">rs77853p@pace.edu </a>)<br />Scrum Lead / Developer<br></td> 
     <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/marla/Profile-Images/MarlaProfileImage2.jpg" width="200"><br />Marla Capistran<br>(<a href="mailto:mc08144p@pace.edu">mc08144p@pace.edu</a>)<br />Team Leader<br></td>
     <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Anthony_Munoz_Photo.jpg" width="200"><br />Anthony Munoz<br>(<a href="mailto:am15943n@pace.edu">am15943n@pace.edu</a>)<br />Quality Assurance / Tester<br></td>
     <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/marla/Profile-Images/RahulProfileImage1.jpg" width="200"><br />Rahul Nayanegali<br>(<a href="mailto:rn06857n@pace.edu">rn06857n@pace.edu </a>)<br />Developer<br></td>
