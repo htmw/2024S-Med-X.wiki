@@ -112,14 +112,6 @@ Following several brainstorming sessions, the product designer of our team recom
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-plain.svg" title="Firebase" alt="Firebase" width="120" height="120"/>
       <br />Firebase
     </td>
-    <td align="center" valign="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" title="AWS" alt="AWS" width="120" height="120"/>
-      <br />AWS
-    </td>
-    <td align="center" valign="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" title="Azure" alt="Azure" width="120" height="120"/>
-      <br />Azure
-    </td>
   </tr>
 </table>
 
