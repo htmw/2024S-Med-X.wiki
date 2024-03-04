@@ -94,8 +94,8 @@ Following several brainstorming sessions, the product designer of our team recom
       <br />TensorFlow
     </td>
     <td align="center" valign="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" title="Postman" alt="Postman" width="120" height="120"/>
-      <br />Postman
+       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/insomnia/insomnia-original.svg" title="Insomnia" alt="Insomnia" width="120" height="120"/>
+      <br />Insomnia
     </td>
   </tr>
 </table>
