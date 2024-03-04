@@ -82,10 +82,6 @@ Following several brainstorming sessions, the product designer of our team recom
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" title="Python" alt="Python" width="120" height="120"/>
       <br />Python
     </td>
-    <td align="center" valign="center">
-      <img src="https://nestjs.com/logo-small.ede75a6b.svg" title="NestJS" alt="NestJS" width="120" height="120"/>
-      <br />NestJS
-    </td>
   </tr>
 </table>
 
