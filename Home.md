@@ -146,7 +146,7 @@ Following several brainstorming sessions, the product designer of our team recom
 
 ## Presentations (Sprint Reviews)
 
-### Sprint 1
+### Sprints
 
 1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=sxTANt6DNpc) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/main/Videos/Presentations/Med-X-Deliverable-1-Presentation.mp4) 
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%201%20Presentation.pdf)
@@ -162,9 +162,19 @@ Following several brainstorming sessions, the product designer of our team recom
 1. [Watch Sprint 1 Retrospective](https://www.youtube.com/watch?v=9q8blG1430M) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/main/Videos/Retrospectives/Med-X-Retrospective%201%20Video.mp4) 
 2. [Watch Sprint 2 Retrospective]() | [Click here to download mp4 File]()
 
+## Sprint Burndown Charts and Completed Tasks
+1. [Sprint 1 Completed Tasks]()
+2. [Sprint 2 Burndown Chart and Completed Tasks]()
+
 ## Team Working Agreement
 
 [Team Working Agreement as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Team_Agreement/Team%20Agreement%20-%20CS%20691.pdf) | [Team Working Agreement as Word Document](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Team_Agreement/Team%20Agreement%20-%20CS%20691.docx)
+
+## Diagrams
+
+[Conceptual Architecture Diagram]()
+[Sequence Diagram]()
+
 
 ***
 
@@ -177,3 +187,12 @@ Following several brainstorming sessions, the product designer of our team recom
 [Doctor](https://github.com/htmw/2024S-Med-X/blob/main/Personas/Doctor%20Persona.pdf)
 <br/> 
 [Radiologist](https://github.com/htmw/2024S-Med-X/blob/main/Personas/Radiologist%20Persona.pdf)
+
+## User Stories
+[View User Stories Spreadsheet as PDF]()
+
+## Acceptance Criteria
+[View Acceptance Criteria as PDF]()
+
+## Application Test Cases
+[View Test Cases as PDF]()
