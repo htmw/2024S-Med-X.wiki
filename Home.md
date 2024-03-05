@@ -152,7 +152,7 @@ Following several brainstorming sessions, the product designer of our team recom
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%201%20Presentation.pdf)
 <br />1b. [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Med-X/blob/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%201%20Presentation.pptx)
 
-2. [Watch Deliverable 2 Presentation Video] | [Click here to download mp4 File]
+2. [Watch Deliverable 2 Presentation Video]() | [Click here to download mp4 File]()
 
 ## Retrospectives
 
