@@ -173,7 +173,16 @@ Following several brainstorming sessions, the product designer of our team recom
 ## Diagrams
 
 [Conceptual Architecture Diagram]()
+<br/>
 [Sequence Diagram]()
+<br/>
+[Context Diagram]()
+<br/>
+[ER Diagram]()
+<br/>
+[State Diagram]()
+<br/>
+[Class Diagram]()
 
 
 ***
@@ -189,10 +198,10 @@ Following several brainstorming sessions, the product designer of our team recom
 [Radiologist](https://github.com/htmw/2024S-Med-X/blob/main/Personas/Radiologist%20Persona.pdf)
 
 ## User Stories
-[View User Stories Spreadsheet as PDF]()
+[View User Stories Spreadsheet as PDF]() | [Download User Stories as Excel Workbook]()
 
 ## Acceptance Criteria
-[View Acceptance Criteria as PDF]()
+[View Acceptance Criteria as PDF]() | [Download Acceptance Criteria as Excel Workbook]()
 
 ## Application Test Cases
-[View Test Cases as PDF]()
+[View Test Cases as PDF]() | [Download Test Cases as Excel Workbook]()
