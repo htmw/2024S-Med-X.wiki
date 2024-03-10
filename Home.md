@@ -155,7 +155,7 @@ Following several brainstorming sessions, the product designer of our team recom
 2. [Watch Deliverable 2 Presentation Video]() | [Click here to download mp4 File]()
 <br />2a. [View Deliverable 2 Presentation Slides as PDF]()
 <br />2b. [Download Deliverable 2 Presentation Slides as PowerPoint]()
-<br />2c. [Watch Demo 1]()
+<br />2c. [Watch Demo 1](https://github.com/htmw/2024S-Med-X/marla/Videos/MVP-MED-X%20(Sprint%202).mp4)
 
 ## Retrospectives
 
