@@ -174,7 +174,7 @@ Following several brainstorming sessions, the product designer of our team recom
 
 [Conceptual Architecture Diagram]()
 <br/>
-[Sequence Diagram]()
+[Sequence Diagram](https://github.com/htmw/2024S-Med-X/blob/anthony/Documents/Diagrams/Med-X%20AI%20Sequence%20Diagram.png)
 <br/>
 [Context Diagram](https://github.com/htmw/2024S-Med-X/blob/anthony/Documents/Diagrams/Context%20Diagram.png)
 <br/>
