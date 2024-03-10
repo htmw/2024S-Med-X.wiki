@@ -176,7 +176,7 @@ Following several brainstorming sessions, the product designer of our team recom
 <br/>
 [Sequence Diagram]()
 <br/>
-[Context Diagram]()
+[Context Diagram](https://github.com/htmw/2024S-Med-X/blob/anthony/Documents/Diagrams/Context%20Diagram.png)
 <br/>
 [ER Diagram]()
 <br/>
