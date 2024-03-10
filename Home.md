@@ -135,6 +135,10 @@ Following several brainstorming sessions, the product designer of our team recom
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" title="Docker" alt="Docker" width="120" height="120"/>
       <br />Docker
     </td>
+   <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original-wordmark.svg" title="Jira" alt="Jira" width="120" height="120"/>
+      <br />Jira
+    </td>
     </td>
     </td>
   </tr>
