@@ -97,10 +97,6 @@ Following several brainstorming sessions, the product designer of our team recom
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" title="TensorFlow" alt="TensorFlow" width="120" height="120"/>
       <br />TensorFlow
     </td>
-    <td align="center" valign="center">
-       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/insomnia/insomnia-original.svg" title="Insomnia" alt="Insomnia" width="120" height="120"/>
-      <br />Insomnia
-    </td>
   </tr>
 </table>
 
@@ -139,7 +135,9 @@ Following several brainstorming sessions, the product designer of our team recom
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original-wordmark.svg" title="Jira" alt="Jira" width="120" height="120"/>
       <br />Jira
     </td>
-    </td>
+    <td align="center" valign="center">
+       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/insomnia/insomnia-original.svg" title="Insomnia" alt="Insomnia" width="120" height="120"/>
+      <br />Insomnia
     </td>
   </tr>
 </table>
