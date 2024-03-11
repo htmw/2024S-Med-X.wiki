@@ -148,29 +148,41 @@ Following several brainstorming sessions, the product designer of our team recom
 
 ## Presentations (Sprint Reviews)
 
-### Sprints
+### Sprint 1
 
 1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=sxTANt6DNpc) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/main/Videos/Presentations/Med-X-Deliverable-1-Presentation.mp4) 
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%201%20Presentation.pdf)
 <br />1b. [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Med-X/blob/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%201%20Presentation.pptx)
 
+### Sprint 2
+
 2. [Watch Deliverable 2 Presentation Video]() | [Click here to download mp4 File]()
 <br />2a. [View Deliverable 2 Presentation Slides as PDF]()
 <br />2b. [Download Deliverable 2 Presentation Slides as PowerPoint]()
-<br />2c. [Watch Demo 1](https://www.youtube.com/watch?v=74pbCkOKgA8) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/marla/Videos/MVP-MED-X%20(1).mp4)
+<br />2c. [Watch Prototype](https://www.youtube.com/watch?v=74pbCkOKgA8) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/marla/Videos/MVP-MED-X%20(1).mp4)
+<br />2d. [Watch Demo](https://www.youtube.com/watch?v=74pbCkOKgA8) | [Click here to download mp4 File. GOES ON YOUTUBE](https://github.com/htmw/2024S-Med-X/blob/marla/Videos/MVP-MED-X%20(1).mp4
+<br />2e. [Sprint 2 Front-End Source Code]() | [Sprint 2 Back-End Source Code]()
+
+***
+
+## Sprint Burndown Charts and Completed Tasks
+
+1. [Sprint 2 Burndown Chart]() | [Sprint 2 Completed Tasks]()
+
+***
 
 ## Retrospectives
 
 1. [Watch Sprint 1 Retrospective](https://www.youtube.com/watch?v=9q8blG1430M) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/main/Videos/Retrospectives/Med-X-Retrospective%201%20Video.mp4) 
 2. [Watch Sprint 2 Retrospective]() | [Click here to download mp4 File]()
 
-## Sprint Burndown Charts and Completed Tasks
-1. [Sprint 1 Completed Tasks]()
-2. [Sprint 2 Burndown Chart and Completed Tasks]()
+***
 
 ## Team Working Agreement
 
 [Team Working Agreement as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Team_Agreement/Team%20Agreement%20-%20CS%20691.pdf) | [Team Working Agreement as Word Document](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Team_Agreement/Team%20Agreement%20-%20CS%20691.docx)
+
+***
 
 ## Diagrams
 
@@ -185,7 +197,6 @@ Following several brainstorming sessions, the product designer of our team recom
 [State Diagram]()
 <br/>
 [Class Diagram]()
-
 
 ***
 
