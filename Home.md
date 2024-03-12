@@ -97,6 +97,10 @@ Following several brainstorming sessions, the product designer of our team recom
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" title="TensorFlow" alt="TensorFlow" width="120" height="120"/>
       <br />TensorFlow
     </td>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original.svg" title="Keras" alt="Keras" width="120" height="120"/>
+      <br />Keras
+    </td>
   </tr>
 </table>
 
