@@ -170,13 +170,20 @@ Following several brainstorming sessions, the product designer of our team recom
 
 ## Sprint Burndown Charts and Completed Tasks
 
+### Sprint 2
+
 1. [Sprint 2 Burndown Chart](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Burndown_Charts/Med-X%20Sprint%202%20Burndown%20Chart.png) | [Sprint 2 Completed Tasks](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Completed%20Tasks/Med-X%20Sprint%202%20Completed%20Tasks.png)
 
 ***
 
 ## Retrospectives
 
-1. [Watch Sprint 1 Retrospective](https://www.youtube.com/watch?v=9q8blG1430M) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/main/Videos/Retrospectives/Med-X-Retrospective%201%20Video.mp4) 
+### Sprint 1
+
+1. [Watch Sprint 1 Retrospective](https://www.youtube.com/watch?v=9q8blG1430M) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/main/Videos/Retrospectives/Med-X-Retrospective%201%20Video.mp4)
+
+### Sprint 2
+
 2. [Watch Sprint 2 Retrospective](https://www.youtube.com/watch?v=8nOer2Bf0dE) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/main/Videos/Retrospectives/Med-X-Retrospective%202%20Video.mp4)
 
 ***
