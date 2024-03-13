@@ -172,7 +172,7 @@ Following several brainstorming sessions, the product designer of our team recom
 
 ### Sprint 2
 
-1. [Sprint 2 Burndown Chart](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Burndown_Charts/Med-X%20Sprint%202%20Burndown%20Chart.png) | [Sprint 2 Completed Tasks](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Completed%20Tasks/Med-X%20Sprint%202%20Completed%20Tasks.png)
+1. [Sprint 2 Burndown Chart](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Burndown_Charts/Med-X%20Sprint%202%20Burndown%20Chart.png) | [Sprint 2 Completed Tasks](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Completed_Tasks/Med-X%20Sprint%202%20Completed%20Tasks.png)
 
 ***
 
