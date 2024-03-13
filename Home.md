@@ -1,5 +1,5 @@
 # Med-X AI Wiki 
-<img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Med-X%20Logo.png" width="200" height="200">
+<img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Logos/Med-X%20Logo.png" width="200" height="200">
 
 ***
 
@@ -17,17 +17,17 @@ The application uses neural network models that will detect common chest health 
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/main/Profile-Images/Ronaldo.jpg" width="200">
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Profile%20Images/Ronaldo.jpg" width="200">
 <br />Ronaldo Simbana<br>(<a href="mailto:rs77853p@pace.edu">rs77853p@pace.edu </a>)<br />Scrum Master/Developer<br></td> 
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/marla/Profile-Images/MarlaProfileImage2.jpg" width="200" height="250"> <br />Marla Capistran<br>(<a href="mailto:mc08144p@pace.edu">mc08144p@pace.edu</a>)<br />Team Leader/Firebase Admin<br></td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Anthony_Munoz_Photo.jpg" width="200"><br />Anthony Munoz<br>(<a href="mailto:am15943n@pace.edu">am15943n@pace.edu</a>)<br />Quality Assurance/Tester Developer<br></td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/marla/Profile-Images/RahulProfileImage1.jpg" width="200" height="250"><br />Rahul Nayanegali<br>(<a href="mailto:rn06857n@pace.edu">rn06857n@pace.edu </a>)<br />Developer<br></td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Profile%20Images/MarlaProfileImage2.jpg" width="200" height="250"> <br />Marla Capistran<br>(<a href="mailto:mc08144p@pace.edu">mc08144p@pace.edu</a>)<br />Team Leader/Firebase Admin<br></td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Profile%20Images/Anthony_Munoz_Photo.jpg" width="200"><br />Anthony Munoz<br>(<a href="mailto:am15943n@pace.edu">am15943n@pace.edu</a>)<br />Quality Assurance/Tester Developer<br></td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Profile%20Images/RahulProfileImage1.jpg" width="200" height="250"><br />Rahul Nayanegali<br>(<a href="mailto:rn06857n@pace.edu">rn06857n@pace.edu </a>)<br />Developer<br></td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/marla/Profile-Images/LeannaProfileImage.jpg" width="200" height="250"><br />Leanna Machado<br />(<a href="mailto:lm77202p@pace.edu">lm77202p@pace.edu</a>)<br />Developer<br></td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/marla/Profile-Images/ChrisProfileImage1.jpg" width="200" height="250"><br />Christopher Ospina<br>(<a href="co05453n@pace.edu">co05453n@pace.edu</a>)<br />Developer<br></td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Filippo_Zallocco_Photo.jpeg" width="200" height="300"><br />Filippo Zallocco<br>(<a href="mailto:fz46756n@pace.edu">fz46756n@pace.edu</a>)<br />Developer<br></td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/marla/Profile-Images/PreetProfileImage1.jpg" width="200" height="250"><br />Prithvi Raimangya<br>(<a href="pr21243n@pace.edu ">pr21243n@pace.edu</a>)<br />Designer / Developer <br></td> 
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Profile%20Images/LeannaProfileImage.jpg" width="200" height="250"><br />Leanna Machado<br />(<a href="mailto:lm77202p@pace.edu">lm77202p@pace.edu</a>)<br />Developer<br></td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Profile%20Images/ChrisProfileImage1.jpg" width="200" height="250"><br />Christopher Ospina<br>(<a href="co05453n@pace.edu">co05453n@pace.edu</a>)<br />Developer<br></td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Profile%20Images/Filippo_Zallocco_Photo.jpg" width="200" height="300"><br />Filippo Zallocco<br>(<a href="mailto:fz46756n@pace.edu">fz46756n@pace.edu</a>)<br />Developer<br></td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Profile%20Images/PreetProfileImage1.jpg" width="200" height="250"><br />Prithvi Raimangya<br>(<a href="pr21243n@pace.edu ">pr21243n@pace.edu</a>)<br />Designer / Developer <br></td> 
   </tr>
 </table>
 
@@ -36,10 +36,10 @@ The application uses neural network models that will detect common chest health 
 # Project Design
 
 ## Brainstorming Design
-<img src="https://github.com/htmw/2024S-Med-X/blob/ronaldo/Project%20Design%20Pictures/Brainstorming%20App%20Design.jpeg" width="300" height="200">
+<img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Project%20Design%20Pictures/Brainstorming%20App%20Design.jpeg" width="300" height="200">
 
 ## Final Design
-<img src="https://github.com/htmw/2024S-Med-X/blob/ronaldo/Project%20Design%20Pictures/Final%20Design%20App.jpeg" width="300" height="200">
+<img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Project%20Design%20Pictures/Final%20Design%20App.jpeg" width="300" height="200">
 
 Following several brainstorming sessions, the product designer of our team recommended leveraging Figma to implement our application concept. Next, he presented his version of the app, including a high-level overview of its functionalities. Finally, we integrated the common features from all members' drafts into the designer’s sketch, delivering a final, practical design.
 
