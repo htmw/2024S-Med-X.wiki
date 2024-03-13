@@ -161,23 +161,23 @@ Following several brainstorming sessions, the product designer of our team recom
 ### Sprint 2
 
 2. [Watch Deliverable 2 Presentation Video]() | [Click here to download mp4 File]()
-<br />2a. [View Deliverable 2 Presentation Slides as PDF]()
-<br />2b. [Download Deliverable 2 Presentation Slides as PowerPoint]()
-<br />2c. [Watch Demo](https://www.youtube.com/watch?v=74pbCkOKgA8) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/marla/Videos/MVP-MED-X%20(1).mp4)
-<br />2e. [Sprint 2 Front-End Source Code]() | [Sprint 2 Back-End Source Code]()
+<br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%202%20Presentation.pdf)
+<br />2b. [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Med-X/blob/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%202%20Presentation.pptx)
+<br />2c. [Watch Demo](https://www.youtube.com/watch?v=74pbCkOKgA8) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/main/Videos/Demos/MVP-MED-X%20Sprint%202.mp4)
+<br />2e. [Sprint 2 Front-End Source Code](https://github.com/htmw/2024S-Med-X/tree/main/Project/my-react-app) | [Sprint 2 Back-End Source Code](https://github.com/htmw/2024S-Med-X/tree/main/flask-server)
 
 ***
 
 ## Sprint Burndown Charts and Completed Tasks
 
-1. [Sprint 2 Burndown Chart]() | [Sprint 2 Completed Tasks]()
+1. [Sprint 2 Burndown Chart](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Burndown_Charts/Med-X%20Sprint%202%20Burndown%20Chart.png) | [Sprint 2 Completed Tasks](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Completed%20Tasks/Med-X%20Sprint%202%20Completed%20Tasks.png)
 
 ***
 
 ## Retrospectives
 
 1. [Watch Sprint 1 Retrospective](https://www.youtube.com/watch?v=9q8blG1430M) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/main/Videos/Retrospectives/Med-X-Retrospective%201%20Video.mp4) 
-2. [Watch Sprint 2 Retrospective](https://www.youtube.com/watch?v=8nOer2Bf0dE) | [Click here to download mp4 File]()
+2. [Watch Sprint 2 Retrospective](https://www.youtube.com/watch?v=8nOer2Bf0dE) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/main/Videos/Retrospectives/Med-X-Retrospective%202%20Video.mp4)
 
 ***
 
@@ -189,17 +189,17 @@ Following several brainstorming sessions, the product designer of our team recom
 
 ## Diagrams
 
-[Conceptual Architecture Diagram]()
+[Conceptual Architecture Diagram](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Diagrams/Architecture%20Diagram.png)
 <br/>
-[Sequence Diagram](https://github.com/htmw/2024S-Med-X/blob/anthony/Documents/Diagrams/Med-X%20AI%20Sequence%20Diagram.png)
+[Sequence Diagram](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Diagrams/Med-X%20AI%20Sequence%20Diagram.png)
 <br/>
-[Context Diagram](https://github.com/htmw/2024S-Med-X/blob/anthony/Documents/Diagrams/Context%20Diagram.png)
+[Context Diagram](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Diagrams/Context%20Diagram.jpg)
 <br/>
-[ER Diagram]()
+[ER Diagram](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Diagrams/Med-X%20ERD%20Diagram.png)
 <br/>
-[State Diagram]()
+[State Diagram](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Diagrams/MedX%20State%20Diagram.PNG)
 <br/>
-[Class Diagram]()
+[Class Diagram](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Diagrams/Med-X%20Class%20Diagram.jpg)
 
 ***
 
@@ -207,17 +207,17 @@ Following several brainstorming sessions, the product designer of our team recom
 
 ## Product Personas
 
-[Patient](https://github.com/htmw/2024S-Med-X/blob/main/Personas/Patient%20Persona.pdf)
+[Patient](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Personas/Patient%20Persona.pdf)
 <br/>
-[Doctor](https://github.com/htmw/2024S-Med-X/blob/main/Personas/Doctor%20Persona.pdf)
+[Doctor](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Personas/Doctor%20Persona.pdf)
 <br/> 
-[Radiologist](https://github.com/htmw/2024S-Med-X/blob/main/Personas/Radiologist%20Persona.pdf)
+[Radiologist](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Personas/Radiologist%20Persona.pdf)
 
 ## User Stories
-[View User Stories Spreadsheet as PDF]() | [Download User Stories as Excel Workbook]()
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/User_Stories/User%20Stories%20-%20Med-X.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2024S-Med-X/blob/main/Documents/User_Stories/User%20Stories%20-%20Med-X.xlsx)
 
 ## Acceptance Criteria
-[View Acceptance Criteria as PDF]() | [Download Acceptance Criteria as Excel Workbook]()
+[View Acceptance Criteria as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Acceptance_Criteria/Acceptance%20Criteria%20-%20Med-X.pdf) | [Download Acceptance Criteria as Excel Workbook](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Acceptance_Criteria/Acceptance%20Criteria%20-%20Med-X.xlsx)
 
 ## Application Test Cases
-[View Test Cases as PDF]() | [Download Test Cases as Excel Workbook]()
+[View Test Cases as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Application_Test_Cases/Application%20Test%20Cases%20-%20Med-X.pdf) | [Download Test Cases as Excel Workbook](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Application_Test_Cases/Application%20Test%20Cases%20-%20Med-X.xlsx)
