@@ -160,7 +160,7 @@ Following several brainstorming sessions, the product designer of our team recom
 
 ### Sprint 2
 
-2. [Watch Deliverable 2 Presentation Video]() | [Click here to download mp4 File]()
+2. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=2AsDJzyugOE) | [Click here to download mp4 File]()
 <br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%202%20Presentation.pdf)
 <br />2b. [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Med-X/blob/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%202%20Presentation.pptx)
 <br />2c. [Watch Demo](https://www.youtube.com/watch?v=74pbCkOKgA8) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/main/Videos/Demos/MVP-MED-X%20Sprint%202.mp4)
