@@ -246,10 +246,31 @@ Following several brainstorming sessions, the product designer of our team recom
 [Radiologist](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Personas/Radiologist%20Persona.pdf)
 
 ## User Stories
+
+### Sprint 2
+
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/User_Stories/User%20Stories%20-%20Med-X.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2024S-Med-X/blob/main/Documents/User_Stories/User%20Stories%20-%20Med-X.xlsx)
+
+### Sprint 3
+
 [View User Stories Spreadsheet as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/User_Stories/User%20Stories%20-%20Med-X.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2024S-Med-X/blob/main/Documents/User_Stories/User%20Stories%20-%20Med-X.xlsx)
 
 ## Acceptance Criteria
+
+### Sprint 2
+
+[View Acceptance Criteria as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Acceptance_Criteria/Acceptance%20Criteria%20-%20Med-X.pdf) | [Download Acceptance Criteria as Excel Workbook](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Acceptance_Criteria/Acceptance%20Criteria%20-%20Med-X.xlsx)
+
+### Sprint 3
+
 [View Acceptance Criteria as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Acceptance_Criteria/Acceptance%20Criteria%20-%20Med-X.pdf) | [Download Acceptance Criteria as Excel Workbook](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Acceptance_Criteria/Acceptance%20Criteria%20-%20Med-X.xlsx)
 
 ## Application Test Cases
+
+### Sprint 2
+
+[View Test Cases as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Application_Test_Cases/Application%20Test%20Cases%20-%20Med-X.pdf) | [Download Test Cases as Excel Workbook](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Application_Test_Cases/Application%20Test%20Cases%20-%20Med-X.xlsx)
+
+### Sprint 3
+
 [View Test Cases as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Application_Test_Cases/Application%20Test%20Cases%20-%20Med-X.pdf) | [Download Test Cases as Excel Workbook](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Application_Test_Cases/Application%20Test%20Cases%20-%20Med-X.xlsx)
