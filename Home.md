@@ -148,6 +148,15 @@ Following several brainstorming sessions, the product designer of our team recom
  
 ***
 
+# Med-X AI Final Artifacts
+
+## Application Manuals
+
+### Med-X AI Technical Paper
+
+1. [View Technical Paper as PDF]()
+2. [Download Technical Paper as Word Document]()
+
 # CS691 - Spring 2024 Deliverables
 
 ## Presentations (Sprint Reviews)
@@ -168,11 +177,11 @@ Following several brainstorming sessions, the product designer of our team recom
 
 ### Sprint 3
 
-2. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=2AsDJzyugOE) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/main/Videos/Presentations/Med-X%20Deliverable-2-Presentation.mp4)
-<br />2a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%202%20Presentation.pdf)
-<br />2b. [Download Deliverable 3 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Med-X/blob/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%202%20Presentation.pptx)
-<br />2c. [Watch Sprint 3 Demo](https://www.youtube.com/watch?v=74pbCkOKgA8) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/main/Videos/Demos/MVP-MED-X%20Sprint%202.mp4)
-<br />2e. [Sprint 3 Front-End Source Code](https://github.com/htmw/2024S-Med-X/tree/main/Project/my-react-app) | [Sprint 3 Back-End Source Code](https://github.com/htmw/2024S-Med-X/tree/main/flask-server)
+3. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=2AsDJzyugOE) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/main/Videos/Presentations/Med-X%20Deliverable-2-Presentation.mp4)
+<br />3a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%202%20Presentation.pdf)
+<br />3b. [Download Deliverable 3 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Med-X/blob/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%202%20Presentation.pptx)
+<br />3c. [Watch Sprint 3 Demo](https://www.youtube.com/watch?v=74pbCkOKgA8) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/main/Videos/Demos/MVP-MED-X%20Sprint%202.mp4)
+<br />3e. [Sprint 3 Front-End Source Code](https://github.com/htmw/2024S-Med-X/tree/main/Project/my-react-app) | [Sprint 3 Back-End Source Code](https://github.com/htmw/2024S-Med-X/tree/main/flask-server)
 
 ***
 
