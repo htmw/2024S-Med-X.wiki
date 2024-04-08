@@ -209,7 +209,7 @@ Following several brainstorming sessions, the product designer of our team recom
 
 ### Sprint 3
 
-2. [Watch Sprint 3 Retrospective](https://www.youtube.com/watch?v=8nOer2Bf0dE) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/main/Videos/Retrospectives/Med-X-Retrospective%202%20Video.mp4)
+2. [Watch Sprint 3 Retrospective](https://www.youtube.com/watch?v=ijWdYObuotA) | [Click here to download mp4 File]()
 
 ***
 
