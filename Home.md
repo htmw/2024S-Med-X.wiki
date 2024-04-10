@@ -154,8 +154,8 @@ Following several brainstorming sessions, the product designer of our team recom
 
 ### Med-X AI Technical Paper
 
-1. [View Technical Paper as PDF]()
-2. [Download Technical Paper as Word Document]()
+1. [View Technical Paper as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Technical_Paper/Med-X%20Thorax%20Disease%20Detector%20Paper.pdf)
+2. [Download Technical Paper as Word Document](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Technical_Paper/Med-X%20Thorax%20Disease%20Detector%20Paper.docx)
 
 # CS691 - Spring 2024 Deliverables
 
@@ -193,7 +193,7 @@ Following several brainstorming sessions, the product designer of our team recom
 
 ### Sprint 3
 
-1. [Sprint 3 Burndown Chart](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Burndown_Charts/Med-X%20Sprint%202%20Burndown%20Chart.png) | [Sprint 3 Completed Tasks](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Completed_Tasks/Med-X%20Sprint%202%20Completed%20Tasks.png)
+1. [Sprint 3 Burndown Chart](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Burndown_Charts/Med-X%20Sprint%203%20Burndown%20Chart.png) | [Sprint 3 Completed Tasks](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Completed_Tasks/Med-X%20Sprint%203%20Completed%20Tasks.png)
 
 ***
 
@@ -249,28 +249,28 @@ Following several brainstorming sessions, the product designer of our team recom
 
 ### Sprint 2
 
-[View User Stories Spreadsheet as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/User_Stories/User%20Stories%20-%20Med-X.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2024S-Med-X/blob/main/Documents/User_Stories/User%20Stories%20-%20Med-X.xlsx)
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/User_Stories/User%20Stories%20Sprint%202%20-%20Med-X.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2024S-Med-X/blob/main/Documents/User_Stories/User%20Stories%20Sprint%202%20-%20Med-X.xlsx)
 
 ### Sprint 3
 
-[View User Stories Spreadsheet as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/User_Stories/User%20Stories%20-%20Med-X.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2024S-Med-X/blob/main/Documents/User_Stories/User%20Stories%20-%20Med-X.xlsx)
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/User_Stories/User%20Stories%20Sprint%203%20-%20Med-X.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2024S-Med-X/blob/main/Documents/User_Stories/User%20Stories%20Sprint%203%20-%20Med-X.xlsx)
 
 ## Acceptance Criteria
 
 ### Sprint 2
 
-[View Acceptance Criteria as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Acceptance_Criteria/Acceptance%20Criteria%20-%20Med-X.pdf) | [Download Acceptance Criteria as Excel Workbook](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Acceptance_Criteria/Acceptance%20Criteria%20-%20Med-X.xlsx)
+[View Acceptance Criteria as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Acceptance_Criteria/Acceptance%20Criteria%20Sprint%202-%20Med-X.pdf) | [Download Acceptance Criteria as Excel Workbook](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Acceptance_Criteria/Acceptance%20Criteria%20Sprint%202-%20Med-X.xlsx)
 
 ### Sprint 3
 
-[View Acceptance Criteria as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Acceptance_Criteria/Acceptance%20Criteria%20-%20Med-X.pdf) | [Download Acceptance Criteria as Excel Workbook](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Acceptance_Criteria/Acceptance%20Criteria%20-%20Med-X.xlsx)
+[View Acceptance Criteria as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Acceptance_Criteria/Acceptance%20Criteria%20Sprint%203-%20Med-X.pdf) | [Download Acceptance Criteria as Excel Workbook](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Acceptance_Criteria/Acceptance%20Criteria%20Sprint%203-%20Med-X.xlsx)
 
 ## Application Test Cases
 
 ### Sprint 2
 
-[View Test Cases as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Application_Test_Cases/Application%20Test%20Cases%20-%20Med-X.pdf) | [Download Test Cases as Excel Workbook](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Application_Test_Cases/Application%20Test%20Cases%20-%20Med-X.xlsx)
+[View Test Cases as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Application_Test_Cases/Application%20Test%20Cases%20Sprint%202%20-%20Med-X.pdf) | [Download Test Cases as Excel Workbook](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Application_Test_Cases/Application%20Test%20Cases%20Sprint%202%20-%20Med-X.xlsx)
 
 ### Sprint 3
 
-[View Test Cases as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Application_Test_Cases/Application%20Test%20Cases%20-%20Med-X.pdf) | [Download Test Cases as Excel Workbook](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Application_Test_Cases/Application%20Test%20Cases%20-%20Med-X.xlsx)
+[View Test Cases as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Application_Test_Cases/Application%20Test%20Cases%20Sprint%203-%20Med-X.pdf) | [Download Test Cases as Excel Workbook](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Application_Test_Cases/Application%20Test%20Cases%20Sprint%203%20-%20Med-X.xlsx)
