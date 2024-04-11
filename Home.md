@@ -173,7 +173,7 @@ Following several brainstorming sessions, the product designer of our team recom
 <br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%202%20Presentation.pdf)
 <br />2b. [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Med-X/blob/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%202%20Presentation.pptx)
 <br />2c. [Watch Sprint 2 Demo](https://www.youtube.com/watch?v=74pbCkOKgA8) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/main/Videos/Demos/MVP-MED-X%20Sprint%202.mp4)
-<br />2e. [Sprint 2 Front-End Source Code](https://github.com/htmw/2024S-Med-X/tree/main/Project/my-react-app) | [Sprint 2 Back-End Source Code](https://github.com/htmw/2024S-Med-X/tree/main/flask-server)
+<br />2d. [Sprint 2 Front-End Source Code](https://github.com/htmw/2024S-Med-X/tree/main/Project/my-react-app) | [Sprint 2 Back-End Source Code](https://github.com/htmw/2024S-Med-X/tree/main/flask-server)
 
 ### Sprint 3
 
@@ -181,7 +181,7 @@ Following several brainstorming sessions, the product designer of our team recom
 <br />3a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%203%20Presentation.pdf)
 <br />3b. [Download Deliverable 3 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Med-X/blob/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%203%20Presentation.pptx)
 <br />3c. [Watch Sprint 3 Demo](https://www.youtube.com/watch?v=AwKTHgXkXpw) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/main/Videos/Demos/MVP-MED-X%20Sprint%203.mp4)
-<br />3e. [Sprint 3 Front-End Source Code](https://github.com/htmw/2024S-Med-X/tree/main/Project/my-react-app) | [Sprint 3 Back-End Source Code](https://github.com/htmw/2024S-Med-X/tree/main/flask-server)
+<br />3d. [Sprint 3 Front-End Source Code](https://github.com/htmw/2024S-Med-X/tree/main/Project/my-react-app) | [Sprint 3 Back-End Source Code](https://github.com/htmw/2024S-Med-X/tree/main/flask-server)
 
 ***
 
