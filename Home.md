@@ -240,7 +240,7 @@ Following several brainstorming sessions, the product designer of our team recom
 
 ### Sprint 4
 
-2. [Watch Sprint 4 Retrospective]() | [Click here to download mp4 File]()
+2. [Watch Sprint 4 Retrospective](https://www.youtube.com/watch?v=Tc5cvi0AR1w) | [Click here to download mp4 File]()
 
 ***
 
