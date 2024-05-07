@@ -11,6 +11,8 @@ The application uses neural network models that will detect common chest health 
 
 [Project Description as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Project_Description/Med-X%20Project%20Description.pdf) | [Project Description as Word Document](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Project_Description/Med-X%20Project%20Description.docx)
 
+Team email: (<a href="mailto:medxteam2024@gmail.com">medxteam2024@gmail.com </a>)
+
 ***
 
 # Team Members
