@@ -155,7 +155,7 @@ Following several brainstorming sessions, the product designer of our team recom
 
 ## Final MVP Video
 
-1. [Watch Med-X AI MVP Demo Video]()
+1. [Watch Med-X AI MVP Demo Video](https://www.youtube.com/watch?v=R8cz_p-N4HY)
 2. [Download Med-X AI MVP Demo Video]()
 
 ## Application Manuals
@@ -165,10 +165,10 @@ Following several brainstorming sessions, the product designer of our team recom
 1. [View Installation Manual as PDF]()
 2. [Download Installation Manual as Word Document]()
 
-### API Documentation
+### User Manual
 
-1. [View API Documentation as PDF]()
-2. [Download API Documentation as Word Document]()
+1. [View User Manual as PDF]()
+2. [Download User Manual as Word Document]()
 
 ### Med-X AI Technical Paper
 
@@ -206,7 +206,7 @@ Following several brainstorming sessions, the product designer of our team recom
 4. [Watch Deliverable 4 Presentation Video]() | [Click here to download mp4 File]()
 <br />4a. [View Deliverable 4 Presentation Slides as PDF]()
 <br />4b. [Download Deliverable 4 Presentation Slides as PowerPoint]()
-<br />4c. [Watch Sprint 4 Demo]() | [Click here to download mp4 File]()
+<br />4c. [Watch Sprint 4 Demo](https://www.youtube.com/watch?v=R8cz_p-N4HY) | [Click here to download mp4 File]()
 <br />4d. [Sprint 4 Front-End Source Code]() | [Sprint 4 Back-End Source Code]()
 
 ***
