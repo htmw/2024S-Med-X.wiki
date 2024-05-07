@@ -151,7 +151,7 @@ Following several brainstorming sessions, the product designer of our team recom
  
 ***
 
-# Med-X AI Final Artifacts
+# Med-X AI Final Application Artifacts
 
 ## Final MVP Video
 
