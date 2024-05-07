@@ -155,8 +155,8 @@ Following several brainstorming sessions, the product designer of our team recom
 
 ## Final MVP Video
 
-1. [Watch MVP Demo Video]()
-2. [Download MVP Demo Video]()
+1. [Watch Med-X MVP Demo Video]()
+2. [Download Med-X MVP Demo Video]()
 
 ## Application Manuals
 
