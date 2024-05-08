@@ -204,8 +204,8 @@ Following several brainstorming sessions, the product designer of our team recom
 ### Sprint 4
 
 4. [Watch Deliverable 4 Presentation Video](https://www.youtube.com/watch?v=IgzErUK-1wk) | [Click here to download mp4 File]()
-<br />4a. [View Deliverable 4 Presentation Slides as PDF]()
-<br />4b. [Download Deliverable 4 Presentation Slides as PowerPoint]()
+<br />4a. [View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%204%20Presentation.pdf)
+<br />4b. [Download Deliverable 4 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Med-X/blob/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%204%20Presentation.pptx)
 <br />4c. [Watch Sprint 4 Demo](https://www.youtube.com/watch?v=R8cz_p-N4HY) | [Click here to download mp4 File]()
 <br />4d. [Sprint 4 Front-End Source Code](https://github.com/htmw/2024S-Med-X/tree/main/Project/my-react-app) | [Sprint 4 Back-End Source Code](https://github.com/htmw/2024S-Med-X/tree/main/flask-server)
 
