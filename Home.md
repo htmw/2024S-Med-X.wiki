@@ -223,7 +223,7 @@ Following several brainstorming sessions, the product designer of our team recom
 
 ### Sprint 4
 
-1. [Sprint 4 Burndown Chart]() | [Sprint 4 Completed Tasks]()
+1. [Sprint 4 Burndown Chart](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Burndown_Charts/Med-X%20Sprint%204%20Burndown%20Chart.png) | [Sprint 4 Completed Tasks](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Completed_Tasks/Med-X%20Sprint%204%20Completed%20Tasks.png)
 
 ***
 
@@ -243,7 +243,7 @@ Following several brainstorming sessions, the product designer of our team recom
 
 ### Sprint 4
 
-2. [Watch Sprint 4 Retrospective](https://www.youtube.com/watch?v=Tc5cvi0AR1w) | [Click here to download mp4 File]()
+2. [Watch Sprint 4 Retrospective](https://www.youtube.com/watch?v=Tc5cvi0AR1w) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/main/Videos/Retrospectives/Med-X-Retrospective%204%20Video.mp4)
 
 ***
 
