@@ -203,7 +203,7 @@ Following several brainstorming sessions, the product designer of our team recom
 
 ### Sprint 4
 
-4. [Watch Deliverable 4 Presentation Video](https://www.youtube.com/watch?v=IgzErUK-1wk) | [Click here to download mp4 File]()
+4. [Watch Deliverable 4 Presentation Video](https://www.youtube.com/watch?v=IgzErUK-1wk) | [Click here to download mp4 File](https://paceuniversity-my.sharepoint.com/:v:/r/personal/mc08144p_pace_edu/Documents/Med-X%20Team/Sprint%204/Deliverable/Med-X-Deliverable-Sprint%204.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=RKQjkg)
 <br />4a. [View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%204%20Presentation.pdf)
 <br />4b. [Download Deliverable 4 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Med-X/blob/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%204%20Presentation.pptx)
 <br />4c. [Watch Sprint 4 Demo](https://www.youtube.com/watch?v=R8cz_p-N4HY) | [Click here to download mp4 File]()
