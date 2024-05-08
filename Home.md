@@ -319,4 +319,4 @@ Following several brainstorming sessions, the product designer of our team recom
 
 ### Sprint 4
 
-[View Test Cases as PDF]() | [Download Test Cases as Excel Workbook]()
+[View Test Cases as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Application_Test_Cases/Application%20Test%20Cases%20Sprint%204-%20Med-X.pdf) | [Download Test Cases as Excel Workbook](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Application_Test_Cases/Application%20Test%20Cases%20Sprint%204%20-%20Med-X.xlsx)
