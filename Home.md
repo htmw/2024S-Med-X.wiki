@@ -167,8 +167,8 @@ Following several brainstorming sessions, the product designer of our team recom
 
 ### User Manual
 
-1. [View User Manual as PDF]()
-2. [Download User Manual as Word Document]()
+1. [View User Manual as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/User_Manual/User_Manual_Med-X.pdf)
+2. [Download User Manual as Word Document](https://github.com/htmw/2024S-Med-X/blob/main/Documents/User_Manual/User_Manual_Med-X.docx)
 
 ### Med-X AI Technical Paper
 
