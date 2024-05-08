@@ -162,8 +162,8 @@ Following several brainstorming sessions, the product designer of our team recom
 
 ### Installation Manual
 
-1. [View Installation Manual as PDF]()
-2. [Download Installation Manual as Word Document]()
+1. [View Installation Manual as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Installation_Manual/Med-X%20Installation%20Manual.pdf)
+2. [Download Installation Manual as Word Document](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Installation_Manual/Med-X%20Installation%20Manual.docx)
 
 ### User Manual
 
