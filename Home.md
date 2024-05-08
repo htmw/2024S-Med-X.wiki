@@ -203,7 +203,7 @@ Following several brainstorming sessions, the product designer of our team recom
 
 ### Sprint 4
 
-4. [Watch Deliverable 4 Presentation Video]https://www.youtube.com/watch?v=IgzErUK-1wk() | [Click here to download mp4 File]()
+4. [Watch Deliverable 4 Presentation Video](https://www.youtube.com/watch?v=IgzErUK-1wk) | [Click here to download mp4 File]()
 <br />4a. [View Deliverable 4 Presentation Slides as PDF]()
 <br />4b. [Download Deliverable 4 Presentation Slides as PowerPoint]()
 <br />4c. [Watch Sprint 4 Demo](https://www.youtube.com/watch?v=R8cz_p-N4HY) | [Click here to download mp4 File]()
