@@ -156,7 +156,7 @@ Following several brainstorming sessions, the product designer of our team recom
 ## Final MVP Video
 
 1. [Watch Med-X AI MVP Demo Video](https://www.youtube.com/watch?v=R8cz_p-N4HY)
-2. [Download Med-X AI MVP Demo Video]()
+2. [Download Med-X AI MVP Demo Video](https://github.com/htmw/2024S-Med-X/blob/main/Videos/Demos/MVP-MED-X%20Sprint%204.mp4)
 
 ## Application Manuals
 
@@ -207,7 +207,7 @@ Following several brainstorming sessions, the product designer of our team recom
 <br />4a. [View Deliverable 4 Presentation Slides as PDF]()
 <br />4b. [Download Deliverable 4 Presentation Slides as PowerPoint]()
 <br />4c. [Watch Sprint 4 Demo](https://www.youtube.com/watch?v=R8cz_p-N4HY) | [Click here to download mp4 File]()
-<br />4d. [Sprint 4 Front-End Source Code]() | [Sprint 4 Back-End Source Code]()
+<br />4d. [Sprint 4 Front-End Source Code](https://github.com/htmw/2024S-Med-X/tree/main/Project/my-react-app) | [Sprint 4 Back-End Source Code](https://github.com/htmw/2024S-Med-X/tree/main/flask-server)
 
 ***
 
@@ -291,7 +291,7 @@ Following several brainstorming sessions, the product designer of our team recom
 
 ### Sprint 4
 
-[View User Stories Spreadsheet as PDF]() | [Download User Stories as Excel Workbook]()
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/User_Stories/User%20Stories%20Sprint%204%20-%20Med-X.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2024S-Med-X/blob/main/Documents/User_Stories/User%20Stories%20Sprint%204%20-%20Med-X.xlsx)
 
 ## Acceptance Criteria
 
@@ -305,7 +305,7 @@ Following several brainstorming sessions, the product designer of our team recom
 
 ### Sprint 4
 
-[View Acceptance Criteria as PDF]() | [Download Acceptance Criteria as Excel Workbook]()
+[View Acceptance Criteria as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Acceptance_Criteria/Acceptance%20Criteria%20Sprint%204-%20Med-X.pdf) | [Download Acceptance Criteria as Excel Workbook](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Acceptance_Criteria/Acceptance%20Criteria%20Sprint%204-%20Med-X.xlsx)
 
 ## Application Test Cases
 
