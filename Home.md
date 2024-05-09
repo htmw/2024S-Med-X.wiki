@@ -17,22 +17,45 @@ The application uses neural network models that will detect common chest health 
 ***
 
 # Team Members
-
-<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+<table style="width:100%; border-collapse: collapse;">
   <tr>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Profile%20Images/Ronaldo.jpg" width="200">
-<br />Ronaldo Simbana<br>(<a href="mailto:rs77853p@pace.edu">rs77853p@pace.edu </a>)(<a href="mailto:ronaldosimbana@hotmail.com">ronaldosimbana@hotmail.com</a>)<br />Scrum Master/Developer<br></td> 
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Profile%20Images/MarlaProfileImage2.jpg" width="200" height="300"> <br />Marla Capistran<br>(<a href="mailto:mc08144p@pace.edu">mc08144p@pace.edu</a>)(<a href="mailto:marcapistran@gmail.com">marcapistran@gmail.com</a>)<br />Team Leader/Firebase Admin<br></td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Profile%20Images/Anthony_Munoz_Photo.jpg" width="200"><br />Anthony Munoz<br>(<a href="mailto:am15943n@pace.edu">am15943n@pace.edu</a>)(<a href="mailto:A.D.Munoz23@gmail.com">A.D.Munoz23@gmail.com</a>)<br />Quality Assurance/Tester Developer<br></td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Profile%20Images/RahulProfileImage1.jpg" width="200" height="250"><br />Rahul Nayanegali<br>(<a href="mailto:rn06857n@pace.edu">rn06857n@pace.edu </a>)(<a href="mailto:nayanegali.rahul@gmail.com">nayanegali.rahul@gmail.com</a>)<br />Developer<br></td>
+    <td align="center" valign="center" style="padding: 10px;">
+      <img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Profile%20Images/Ronaldo.jpg" width="200" style="max-width: 100%; height: auto;">
+      <br />Ronaldo Simbana<br>(<a href="mailto:rs77853p@pace.edu">rs77853p@pace.edu </a>)(<a href="mailto:ronaldosimbana@hotmail.com">ronaldosimbana@hotmail.com</a>)<br />Scrum Master/Developer<br>
+    </td> 
+    <td align="center" valign="center" style="padding: 10px;">
+      <img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Profile%20Images/MarlaProfileImage2.jpg" width="200" style="max-width: 100%; height: auto;">
+      <br />Marla Capistran<br>(<a href="mailto:mc08144p@pace.edu">mc08144p@pace.edu</a>)(<a href="mailto:marcapistran@gmail.com">marcapistran@gmail.com</a>)<br />Team Leader/Firebase Admin<br>
+    </td>
+    <td align="center" valign="center" style="padding: 10px;">
+      <img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Profile%20Images/Anthony_Munoz_Photo.jpg" width="200" style="max-width: 100%; height: auto;">
+      <br />Anthony Munoz<br>(<a href="mailto:am15943n@pace.edu">am15943n@pace.edu</a>)(<a href="mailto:A.D.Munoz23@gmail.com">A.D.Munoz23@gmail.com</a>)<br />Quality Assurance/Tester Developer<br>
+    </td>
+    <td align="center" valign="center" style="padding: 10px;">
+      <img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Profile%20Images/RahulProfileImage1.jpg" width="200" style="max-width: 100%; height: auto;">
+      <br />Rahul Nayanegali<br>(<a href="mailto:rn06857n@pace.edu">rn06857n@pace.edu </a>)(<a href="mailto:nayanegali.rahul@gmail.com">nayanegali.rahul@gmail.com</a>)<br />Developer<br>
+    </td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Profile%20Images/LeannaProfileImage.jpg" width="200" height="300"><br />Leanna Machado<br />(<a href="mailto:lm77202p@pace.edu">lm77202p@pace.edu</a>)(<a href="mailto:leamachado1204@gmail.com">leamachado1204@gmail.com</a>)<br />Developer<br></td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Profile%20Images/ChrisProfileImage1.jpg" width="200" height="300"><br />Christopher Ospina<br>(<a href="co05453n@pace.edu">co05453n@pace.edu</a>)(<a href="chrisospina99@gmail.com">chrisospina99@gmail.com</a>)<br />Developer<br></td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Profile%20Images/Filippo_Zallocco_Photo.jpg" width="200" height="300"><br />Filippo Zallocco<br>(<a href="mailto:fz46756n@pace.edu">fz46756n@pace.edu</a>)(<a href="mailto:filizall97@gmail.com">filizall97@gmail.com</a>)<br />Developer<br></td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Profile%20Images/PreetProfileImage1.jpg" width="200" height="300"><br />Prithvi Raimangya<br>(<a href="pr21243n@pace.edu ">pr21243n@pace.edu</a>)(<a href="prithviraimangya@gmail.com">prithviraimangya@gmail.com</a>)<br />Designer / Developer <br></td> 
+    <td align="center" valign="center" style="padding: 10px;">
+      <img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Profile%20Images/LeannaProfileImage.jpg" width="200" style="max-width: 100%; height: auto;">
+      <br />Leanna Machado<br />(<a href="mailto:lm77202p@pace.edu">lm77202p@pace.edu</a>)(<a href="mailto:leamachado1204@gmail.com">leamachado1204@gmail.com</a>)<br />Developer<br>
+    </td>
+    <td align="center" valign="center" style="padding: 10px;">
+      <img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Profile%20Images/ChrisProfileImage1.jpg" width="200" style="max-width: 100%; height: auto;">
+      <br />Christopher Ospina<br>(<a href="co05453n@pace.edu">co05453n@pace.edu</a>)(<a href="chrisospina99@gmail.com">chrisospina99@gmail.com</a>)<br />Developer<br>
+    </td>
+    <td align="center" valign="center" style="padding: 10px;">
+      <img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Profile%20Images/Filippo_Zallocco_Photo.jpg" width="200" style="max-width: 100%; height: auto;">
+      <br />Filippo Zallocco<br>(<a href="mailto:fz46756n@pace.edu">fz46756n@pace.edu</a>)(<a href="mailto:filizall97@gmail.com">filizall97@gmail.com</a>)<br />Developer<br>
+    </td>
+    <td align="center" valign="center" style="padding: 10px;">
+      <img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Profile%20Images/PreetProfileImage1.jpg" width="200" style="max-width: 100%; height: auto;">
+      <br />Prithvi Raimangya<br>(<a href="pr21243n@pace.edu ">pr21243n@pace.edu</a>)(<a href="prithviraimangya@gmail.com">prithviraimangya@gmail.com</a>)<br />Designer / Developer <br>
+    </td> 
   </tr>
 </table>
+
 
 ***
 
