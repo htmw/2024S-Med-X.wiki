@@ -163,12 +163,12 @@ Following several brainstorming sessions, the product designer of our team recom
 ### Installation Manual
 
 1. [View Installation Manual as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Installation_Manual/Med-X%20Installation%20Manual.pdf)
-2. [Download Installation Manual as Word Document](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Installation_Manual/Med-X%20Installation%20Manual.docx)
+2. [Download Installation Manual as Word Document](https://github.com/htmw/2024S-Med-X/raw/main/Documents/Installation_Manual/Med-X%20Installation%20Manual.docx)
 
 ### User Manual
 
 1. [View User Manual as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/User_Manual/User_Manual_Med-X.pdf)
-2. [Download User Manual as Word Document](https://github.com/htmw/2024S-Med-X/blob/main/Documents/User_Manual/User_Manual_Med-X.docx)
+2. [Download User Manual as Word Document](https://github.com/htmw/2024S-Med-X/raw/main/Documents/User_Manual/User_Manual_Med-X.docx)
 
 ### Med-X AI Technical Paper
 
@@ -181,32 +181,32 @@ Following several brainstorming sessions, the product designer of our team recom
 
 ### Sprint 1
 
-1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=sxTANt6DNpc) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/main/Videos/Presentations/Med-X-Deliverable-1-Presentation.mp4) 
+1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=sxTANt6DNpc) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/raw/main/Videos/Presentations/Med-X-Deliverable-1-Presentation.mp4) 
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%201%20Presentation.pdf)
-<br />1b. [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Med-X/blob/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%201%20Presentation.pptx)
+<br />1b. [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Med-X/raw/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%201%20Presentation.pptx)
 
 ### Sprint 2
 
-2. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=2AsDJzyugOE) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/main/Videos/Presentations/Med-X%20Deliverable-2-Presentation.mp4)
+2. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=2AsDJzyugOE) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/raw/main/Videos/Presentations/Med-X%20Deliverable-2-Presentation.mp4)
 <br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%202%20Presentation.pdf)
-<br />2b. [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Med-X/blob/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%202%20Presentation.pptx)
-<br />2c. [Watch Sprint 2 Demo](https://www.youtube.com/watch?v=74pbCkOKgA8) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/main/Videos/Demos/MVP-MED-X%20Sprint%202.mp4)
+<br />2b. [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Med-X/raw/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%202%20Presentation.pptx)
+<br />2c. [Watch Sprint 2 Demo](https://www.youtube.com/watch?v=74pbCkOKgA8) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/raw/main/Videos/Demos/MVP-MED-X%20Sprint%202.mp4)
 <br />2d. [Sprint 2 Front-End Source Code](https://github.com/htmw/2024S-Med-X/tree/main/Project/my-react-app) | [Sprint 2 Back-End Source Code](https://github.com/htmw/2024S-Med-X/tree/main/flask-server)
 
 ### Sprint 3
 
-3. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=QPObFLtx_YI) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/main/Videos/Presentations/Med-X-Deliverable-3-Presentation.mp4)
+3. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=QPObFLtx_YI) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/raw/main/Videos/Presentations/Med-X-Deliverable-3-Presentation.mp4)
 <br />3a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%203%20Presentation.pdf)
-<br />3b. [Download Deliverable 3 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Med-X/blob/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%203%20Presentation.pptx)
-<br />3c. [Watch Sprint 3 Demo](https://www.youtube.com/watch?v=AwKTHgXkXpw) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/main/Videos/Demos/MVP-MED-X%20Sprint%203.mp4)
+<br />3b. [Download Deliverable 3 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Med-X/raw/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%203%20Presentation.pptx)
+<br />3c. [Watch Sprint 3 Demo](https://www.youtube.com/watch?v=AwKTHgXkXpw) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/raw/main/Videos/Demos/MVP-MED-X%20Sprint%203.mp4)
 <br />3d. [Sprint 3 Front-End Source Code](https://github.com/htmw/2024S-Med-X/tree/main/Project/my-react-app) | [Sprint 3 Back-End Source Code](https://github.com/htmw/2024S-Med-X/tree/main/flask-server)
 
 ### Sprint 4
 
 4. [Watch Deliverable 4 Presentation Video](https://www.youtube.com/watch?v=IgzErUK-1wk) | [Click here to download mp4 File](https://drive.google.com/uc?export=download&id=1kVi0VP_bLAlt-oi0CfBhsU8pDl1fjQas)
 <br />4a. [View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%204%20Presentation.pdf)
-<br />4b. [Download Deliverable 4 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Med-X/blob/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%204%20Presentation.pptx)
-<br />4c. [Watch Sprint 4 Demo](https://www.youtube.com/watch?v=R8cz_p-N4HY) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/main/Videos/Demos/MVP-MED-X%20Sprint%204.mp4)
+<br />4b. [Download Deliverable 4 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Med-X/raw/main/Documents/PowerPoint_Presentations/Med-X%20AI%20Deliverable%204%20Presentation.pptx)
+<br />4c. [Watch Sprint 4 Demo](https://www.youtube.com/watch?v=R8cz_p-N4HY) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/raw/main/Videos/Demos/MVP-MED-X%20Sprint%204.mp4)
 <br />4d. [Sprint 4 Front-End Source Code](https://github.com/htmw/2024S-Med-X/tree/main/Project/my-react-app) | [Sprint 4 Back-End Source Code](https://github.com/htmw/2024S-Med-X/tree/main/flask-server)
 
 ***
@@ -231,25 +231,25 @@ Following several brainstorming sessions, the product designer of our team recom
 
 ### Sprint 1
 
-1. [Watch Sprint 1 Retrospective](https://www.youtube.com/watch?v=9q8blG1430M) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/main/Videos/Retrospectives/Med-X-Retrospective%201%20Video.mp4)
+1. [Watch Sprint 1 Retrospective](https://www.youtube.com/watch?v=9q8blG1430M) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/raw/main/Videos/Retrospectives/Med-X-Retrospective%201%20Video.mp4)
 
 ### Sprint 2
 
-2. [Watch Sprint 2 Retrospective](https://www.youtube.com/watch?v=8nOer2Bf0dE) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/main/Videos/Retrospectives/Med-X-Retrospective%202%20Video.mp4)
+2. [Watch Sprint 2 Retrospective](https://www.youtube.com/watch?v=8nOer2Bf0dE) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/raw/main/Videos/Retrospectives/Med-X-Retrospective%202%20Video.mp4)
 
 ### Sprint 3
 
-2. [Watch Sprint 3 Retrospective](https://www.youtube.com/watch?v=ijWdYObuotA) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/main/Videos/Retrospectives/Med-X-Retrospective%203%20Video.mp4)
+3. [Watch Sprint 3 Retrospective](https://www.youtube.com/watch?v=ijWdYObuotA) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/raw/main/Videos/Retrospectives/Med-X-Retrospective%203%20Video.mp4)
 
 ### Sprint 4
 
-2. [Watch Sprint 4 Retrospective](https://www.youtube.com/watch?v=Tc5cvi0AR1w) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/blob/main/Videos/Retrospectives/Med-X-Retrospective%204%20Video.mp4)
+4. [Watch Sprint 4 Retrospective](https://www.youtube.com/watch?v=Tc5cvi0AR1w) | [Click here to download mp4 File](https://github.com/htmw/2024S-Med-X/raw/main/Videos/Retrospectives/Med-X-Retrospective%204%20Video.mp4)
 
 ***
 
 ## Team Working Agreement
 
-[Team Working Agreement as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Team_Agreement/Team%20Agreement%20-%20CS%20691.pdf) | [Team Working Agreement as Word Document](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Team_Agreement/Team%20Agreement%20-%20CS%20691.docx)
+[Team Working Agreement as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Team_Agreement/Team%20Agreement%20-%20CS%20691.pdf) | [Team Working Agreement as Word Document](https://github.com/htmw/2024S-Med-X/raw/main/Documents/Team_Agreement/Team%20Agreement%20-%20CS%20691.docx)
 
 ***
 
@@ -283,40 +283,40 @@ Following several brainstorming sessions, the product designer of our team recom
 
 ### Sprint 2
 
-[View User Stories Spreadsheet as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/User_Stories/User%20Stories%20Sprint%202%20-%20Med-X.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2024S-Med-X/blob/main/Documents/User_Stories/User%20Stories%20Sprint%202%20-%20Med-X.xlsx)
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/User_Stories/User%20Stories%20Sprint%202%20-%20Med-X.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2024S-Med-X/raw/main/Documents/User_Stories/User%20Stories%20Sprint%202%20-%20Med-X.xlsx)
 
 ### Sprint 3
 
-[View User Stories Spreadsheet as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/User_Stories/User%20Stories%20Sprint%203%20-%20Med-X.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2024S-Med-X/blob/main/Documents/User_Stories/User%20Stories%20Sprint%203%20-%20Med-X.xlsx)
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/User_Stories/User%20Stories%20Sprint%203%20-%20Med-X.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2024S-Med-X/raw/main/Documents/User_Stories/User%20Stories%20Sprint%203%20-%20Med-X.xlsx)
 
 ### Sprint 4
 
-[View User Stories Spreadsheet as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/User_Stories/User%20Stories%20Sprint%204%20-%20Med-X.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2024S-Med-X/blob/main/Documents/User_Stories/User%20Stories%20Sprint%204%20-%20Med-X.xlsx)
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/User_Stories/User%20Stories%20Sprint%204%20-%20Med-X.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2024S-Med-X/raw/main/Documents/User_Stories/User%20Stories%20Sprint%204%20-%20Med-X.xlsx)
 
 ## Acceptance Criteria
 
 ### Sprint 2
 
-[View Acceptance Criteria as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Acceptance_Criteria/Acceptance%20Criteria%20Sprint%202-%20Med-X.pdf) | [Download Acceptance Criteria as Excel Workbook](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Acceptance_Criteria/Acceptance%20Criteria%20Sprint%202-%20Med-X.xlsx)
+[View Acceptance Criteria as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Acceptance_Criteria/Acceptance%20Criteria%20Sprint%202-%20Med-X.pdf) | [Download Acceptance Criteria as Excel Workbook](https://github.com/htmw/2024S-Med-X/raw/main/Documents/Acceptance_Criteria/Acceptance%20Criteria%20Sprint%202-%20Med-X.xlsx)
 
 ### Sprint 3
 
-[View Acceptance Criteria as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Acceptance_Criteria/Acceptance%20Criteria%20Sprint%203-%20Med-X.pdf) | [Download Acceptance Criteria as Excel Workbook](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Acceptance_Criteria/Acceptance%20Criteria%20Sprint%203-%20Med-X.xlsx)
+[View Acceptance Criteria as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Acceptance_Criteria/Acceptance%20Criteria%20Sprint%203-%20Med-X.pdf) | [Download Acceptance Criteria as Excel Workbook](https://github.com/htmw/2024S-Med-X/raw/main/Documents/Acceptance_Criteria/Acceptance%20Criteria%20Sprint%203-%20Med-X.xlsx)
 
 ### Sprint 4
 
-[View Acceptance Criteria as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Acceptance_Criteria/Acceptance%20Criteria%20Sprint%204-%20Med-X.pdf) | [Download Acceptance Criteria as Excel Workbook](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Acceptance_Criteria/Acceptance%20Criteria%20Sprint%204-%20Med-X.xlsx)
+[View Acceptance Criteria as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Acceptance_Criteria/Acceptance%20Criteria%20Sprint%204-%20Med-X.pdf) | [Download Acceptance Criteria as Excel Workbook](https://github.com/htmw/2024S-Med-X/raw/main/Documents/Acceptance_Criteria/Acceptance%20Criteria%20Sprint%204-%20Med-X.xlsx)
 
 ## Application Test Cases
 
 ### Sprint 2
 
-[View Test Cases as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Application_Test_Cases/Application%20Test%20Cases%20Sprint%202%20-%20Med-X.pdf) | [Download Test Cases as Excel Workbook](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Application_Test_Cases/Application%20Test%20Cases%20Sprint%202%20-%20Med-X.xlsx)
+[View Test Cases as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Application_Test_Cases/Application%20Test%20Cases%20Sprint%202%20-%20Med-X.pdf) | [Download Test Cases as Excel Workbook](https://github.com/htmw/2024S-Med-X/raw/main/Documents/Application_Test_Cases/Application%20Test%20Cases%20Sprint%202%20-%20Med-X.xlsx)
 
 ### Sprint 3
 
-[View Test Cases as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Application_Test_Cases/Application%20Test%20Cases%20Sprint%203-%20Med-X.pdf) | [Download Test Cases as Excel Workbook](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Application_Test_Cases/Application%20Test%20Cases%20Sprint%203%20-%20Med-X.xlsx)
+[View Test Cases as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Application_Test_Cases/Application%20Test%20Cases%20Sprint%203-%20Med-X.pdf) | [Download Test Cases as Excel Workbook](https://github.com/htmw/2024S-Med-X/raw/main/Documents/Application_Test_Cases/Application%20Test%20Cases%20Sprint%203%20-%20Med-X.xlsx)
 
 ### Sprint 4
 
-[View Test Cases as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Application_Test_Cases/Application%20Test%20Cases%20Sprint%204-%20Med-X.pdf) | [Download Test Cases as Excel Workbook](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Application_Test_Cases/Application%20Test%20Cases%20Sprint%204%20-%20Med-X.xlsx)
+[View Test Cases as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Application_Test_Cases/Application%20Test%20Cases%20Sprint%204-%20Med-X.pdf) | [Download Test Cases as Excel Workbook](https://github.com/htmw/2024S-Med-X/raw/main/Documents/Application_Test_Cases/Application%20Test%20Cases%20Sprint%204%20-%20Med-X.xlsx)
