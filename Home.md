@@ -173,7 +173,7 @@ Following several brainstorming sessions, the product designer of our team recom
 ### Med-X AI Technical Paper
 
 1. [View Technical Paper as PDF](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Technical_Paper/Med-X%20Thorax%20Disease%20Detector%20Paper.pdf)
-2. [Download Technical Paper as Word Document](https://github.com/htmw/2024S-Med-X/blob/main/Documents/Technical_Paper/Med-X%20Thorax%20Disease%20Detector%20Paper.docx)
+2. [Download Technical Paper as Word Document](https://github.com/htmw/2024S-Med-X/raw/main/Documents/Technical_Paper/Med-X%20Thorax%20Disease%20Detector%20Paper.docx)
 
 # CS691 - Spring 2024 Deliverables
 
