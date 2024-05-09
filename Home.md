@@ -156,7 +156,7 @@ Following several brainstorming sessions, the product designer of our team recom
 ## Final MVP Video
 
 1. [Watch Med-X AI MVP Demo Video](https://www.youtube.com/watch?v=R8cz_p-N4HY)
-2. [Download Med-X AI MVP Demo Video](https://github.com/htmw/2024S-Med-X/blob/main/Videos/Demos/MVP-MED-X%20Sprint%204.mp4)
+2. [Download Med-X AI MVP Demo Video](https://github.com/htmw/2024S-Med-X/raw/main/Videos/Demos/MVP-MED-X%20Sprint%204.mp4)
 
 ## Application Manuals
 
