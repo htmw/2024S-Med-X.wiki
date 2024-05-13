@@ -1,4 +1,4 @@
-# Med-X AI Wiki - Pace University Capstone Project
+[Click here to download the File](https://www.youtube.com/watch?v=qLt9EOoxXTg)# Med-X AI Wiki - Pace University Capstone Project
 <img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Logos/Med-X%20Logo.png" width="200" height="200">
 
 Team email: <a href="mailto:medxteam2024@gmail.com">medxteam2024@gmail.com </a>
