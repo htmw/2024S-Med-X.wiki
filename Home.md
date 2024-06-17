@@ -1,7 +1,8 @@
 # Med-X AI Wiki - Pace University Capstone Project
-<img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Logos/Med-X%20Logo.png" width="200" height="200">
+<img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Logos/Med-X%20Logo.png" width="200" height="200"><br>
+Live Website: <a href="https://med-x-5f2b4.web.app/">Med-X Ai</a><br>
+Team email: <a href="mailto:medxteam2024@gmail.com">medxteam2024@gmail.com </a> 
 
-Team email: <a href="mailto:medxteam2024@gmail.com">medxteam2024@gmail.com </a>
 
 ***
 
@@ -51,7 +52,7 @@ The application uses neural network models that will detect common chest health 
     </td>
     <td align="center" valign="center" style="padding: 10px;">
       <img src="https://github.com/htmw/2024S-Med-X/blob/main/Images/Profile%20Images/PreetProfileImage1.jpg" width="200" style="max-width: 100%; height: auto;">
-      <br />Prithvi Raimangya<br>(<a href="pr21243n@pace.edu ">pr21243n@pace.edu</a>)(<a href="prithviraimangya@gmail.com">prithviraimangya@gmail.com</a>)<br />Designer / Developer <br>
+      <br />Prithvi Raimangya<br>(<a href="pr21243n@pace.edu ">pr21243n@pace.edu</a>)(<a href="prithviraimangya@gmail.com">prithviraimangya@gmail.com</a>)<br />Project Manager / Designer / Developer <br>
     </td> 
   </tr>
 </table>
